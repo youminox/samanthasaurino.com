@@ -1,0 +1,1405 @@
+{
+  "existingCount": 774,
+  "newPrompts": [
+    {
+      "id": "seo-2026-exp-001",
+      "slug": "rutina-skincare-piel-mixta-lima-humedad",
+      "imageUrl": "/posts-images/seo-2026-exp-001.webp",
+      "sizeBytes": 19168,
+      "prompt": "Mujer joven en baño luminoso aplicando gel hidratante ligero en mejillas con luz natural suave"
+    },
+    {
+      "id": "seo-2026-exp-002",
+      "slug": "niacinamida-beneficios-poros-manchas-piel",
+      "imageUrl": "/posts-images/seo-2026-exp-002.webp",
+      "sizeBytes": 17882,
+      "prompt": "Primer plano de gotero de vidrio ámbar dejando caer una gota transparente de sérum sobre dorso de la mano"
+    },
+    {
+      "id": "seo-2026-exp-003",
+      "slug": "acido-hialuronico-como-aplicar-piel-humeda",
+      "imageUrl": "/posts-images/seo-2026-exp-003.webp",
+      "sizeBytes": 16138,
+      "prompt": "Rostro femenino con bruma facial fina sobre piel limpia bajo luz de estudio cálida"
+    },
+    {
+      "id": "seo-2026-exp-004",
+      "slug": "retinol-principiantes-metodo-sandwich-sin-irritacion",
+      "imageUrl": "/posts-images/seo-2026-exp-004.webp",
+      "sizeBytes": 14858,
+      "prompt": "Mesa de noche minimalista con dos frascos cosméticos de crema hidratante y sérum nocturno"
+    },
+    {
+      "id": "seo-2026-exp-005",
+      "slug": "vitamina-c-manana-proteccion-antioxidante-manchas",
+      "imageUrl": "/posts-images/seo-2026-exp-005.webp",
+      "sizeBytes": 26040,
+      "prompt": "Luz dorada de mañana sobre mujer aplicando sérum antioxidante frente a espejo redondo"
+    },
+    {
+      "id": "seo-2026-exp-006",
+      "slug": "peptidos-en-cosmetica-firmeza-elasticidad-facial",
+      "imageUrl": "/posts-images/seo-2026-exp-006.webp",
+      "sizeBytes": 8958,
+      "prompt": "Textura cremosa ligera de producto con péptidos extendida sobre superficie de mármol blanco"
+    },
+    {
+      "id": "seo-2026-exp-007",
+      "slug": "ceramidas-reparar-barrera-cutanea-danada",
+      "imageUrl": "/posts-images/seo-2026-exp-007.webp",
+      "sizeBytes": 14492,
+      "prompt": "Mujer tocando suavemente su mejilla hidratada con expresión relajada en luz difusa"
+    },
+    {
+      "id": "seo-2026-exp-008",
+      "slug": "bakuchiol-alternativa-vegetal-retinol-piel-sensible",
+      "imageUrl": "/posts-images/seo-2026-exp-008.webp",
+      "sizeBytes": 40280,
+      "prompt": "Frasco cuentagotas verde oliva junto a hojas botánicas frescas sobre tela de lino beige"
+    },
+    {
+      "id": "seo-2026-exp-009",
+      "slug": "acido-salicilico-puntos-negros-poros-obstruidos",
+      "imageUrl": "/posts-images/seo-2026-exp-009.webp",
+      "sizeBytes": 19914,
+      "prompt": "Mujer aplicando tónico facial con disco de algodón reutilizable sobre zona T"
+    },
+    {
+      "id": "seo-2026-exp-010",
+      "slug": "acido-azelaico-rosacea-rojeces-marcas-acne",
+      "imageUrl": "/posts-images/seo-2026-exp-010.webp",
+      "sizeBytes": 18320,
+      "prompt": "Aplicación puntual de crema calmante blanca sobre mejilla con iluminación clínica suave"
+    },
+    {
+      "id": "seo-2026-exp-011",
+      "slug": "yoga-facial-ejercicios-pomulos-surco-nasogeniano",
+      "imageUrl": "/posts-images/seo-2026-exp-011.webp",
+      "sizeBytes": 27830,
+      "prompt": "Mujer realizando masaje ascendente con dedos en pómulos frente a espejo de tocador"
+    },
+    {
+      "id": "seo-2026-exp-012",
+      "slug": "drenaje-linfatico-facial-reducir-retencion-liquidos",
+      "imageUrl": "/posts-images/seo-2026-exp-012.webp",
+      "sizeBytes": 11692,
+      "prompt": "Manos femeninas deslizando suavemente a lo largo del cuello hacia clavícula en luz matinal"
+    },
+    {
+      "id": "seo-2026-exp-013",
+      "slug": "cuidado-contorno-ojos-bolsas-vs-ojeras-pigmentadas",
+      "imageUrl": "/posts-images/seo-2026-exp-013.webp",
+      "sizeBytes": 15716,
+      "prompt": "Primer plano de mujer aplicando crema de ojos con dedo anular bajo el párpado inferior"
+    },
+    {
+      "id": "seo-2026-exp-014",
+      "slug": "cuidado-cuello-escote-evitar-flacidez-tech-neck",
+      "imageUrl": "/posts-images/seo-2026-exp-014.webp",
+      "sizeBytes": 8706,
+      "prompt": "Perfil elegante de mujer aplicando crema hidratante en cuello con movimiento ascendente"
+    },
+    {
+      "id": "seo-2026-exp-015",
+      "slug": "preparacion-piel-antes-maquillaje-eventos-larga-duracion",
+      "imageUrl": "/posts-images/seo-2026-exp-015.webp",
+      "sizeBytes": 22484,
+      "prompt": "Tocador ordenado con brochas limpias, bruma hidratante y cintas lifting listas para evento"
+    },
+    {
+      "id": "seo-2026-exp-016",
+      "slug": "doble-limpieza-facial-cuando-es-necesaria",
+      "imageUrl": "/posts-images/seo-2026-exp-016.webp",
+      "sizeBytes": 23938,
+      "prompt": "Mujer emulsionando bálsamo limpiador con agua tibia sobre lavabo de cerámica blanca"
+    },
+    {
+      "id": "seo-2026-exp-017",
+      "slug": "rutina-facial-piel-30-anos-prevencion-firmeza",
+      "imageUrl": "/posts-images/seo-2026-exp-017.webp",
+      "sizeBytes": 18976,
+      "prompt": "Mujer de treinta años sonriendo con piel luminosa natural en dormitorio soleado"
+    },
+    {
+      "id": "seo-2026-exp-018",
+      "slug": "rutina-facial-piel-40-anos-densidad-hidratacion",
+      "imageUrl": "/posts-images/seo-2026-exp-018.webp",
+      "sizeBytes": 22138,
+      "prompt": "Mujer de cuarenta años con cabello recogido aplicando crema nutritiva nocturna"
+    },
+    {
+      "id": "seo-2026-exp-019",
+      "slug": "protector-solar-facial-reaplicar-sin-arruinar-maquillaje",
+      "imageUrl": "/posts-images/seo-2026-exp-019.webp",
+      "sizeBytes": 38368,
+      "prompt": "Mujer al aire libre aplicando protector solar en barra sobre pómulo con espejo compacto"
+    },
+    {
+      "id": "seo-2026-exp-020",
+      "slug": "piel-deshidratada-vs-piel-seca-como-diferenciarlas",
+      "imageUrl": "/posts-images/seo-2026-exp-020.webp",
+      "sizeBytes": 23440,
+      "prompt": "Comparativa visual de textura acuosa transparente vs crema densa sobre cristal"
+    },
+    {
+      "id": "seo-2026-exp-021",
+      "slug": "exfoliacion-quimica-aha-bha-pha-cual-necesitas",
+      "imageUrl": "/posts-images/seo-2026-exp-021.webp",
+      "sizeBytes": 10184,
+      "prompt": "Tres frascos minimalistas etiquetados sobre bandeja acrílica en baño moderno"
+    },
+    {
+      "id": "seo-2026-exp-022",
+      "slug": "manchas-solares-vs-melasma-enfoque-cosmetico",
+      "imageUrl": "/posts-images/seo-2026-exp-022.webp",
+      "sizeBytes": 16368,
+      "prompt": "Mujer aplicando protector solar con color en rostro junto a ventana con cortina traslúcida"
+    },
+    {
+      "id": "seo-2026-exp-023",
+      "slug": "mascarillas-nocturnas-sleeping-masks-cuando-usarlas",
+      "imageUrl": "/posts-images/seo-2026-exp-023.webp",
+      "sizeBytes": 18294,
+      "prompt": "Textura gel azulada translúcida en tarro abierto sobre mesita de noche"
+    },
+    {
+      "id": "seo-2026-exp-024",
+      "slug": "errores-combinar-activos-skincare-que-irritan",
+      "imageUrl": "/posts-images/seo-2026-exp-024.webp",
+      "sizeBytes": 44338,
+      "prompt": "Dos frascos de sérum separados por una línea visual sobre piedra travertino"
+    },
+    {
+      "id": "seo-2026-exp-025",
+      "slug": "mejores-fajas-faciales-reductoras-papada-guia-compra",
+      "imageUrl": "/posts-images/seo-2026-exp-025.webp",
+      "sizeBytes": 18398,
+      "prompt": "Faja facial ergonómica color beige rosado sobre superficie limpia con cinta métrica estética"
+    },
+    {
+      "id": "seo-2026-exp-026",
+      "slug": "mejores-cintas-lifting-facial-invisibles-comparativa",
+      "imageUrl": "/posts-images/seo-2026-exp-026.webp",
+      "sizeBytes": 18738,
+      "prompt": "Caja elegante abierta mostrando tiras adhesivas lifting ultrafinas y bandas elásticas"
+    },
+    {
+      "id": "seo-2026-exp-027",
+      "slug": "mejores-protectores-solares-toque-seco-piel-grasa",
+      "imageUrl": "/posts-images/seo-2026-exp-027.webp",
+      "sizeBytes": 28276,
+      "prompt": "Tubo de protector solar minimalista sobre arena fina clara con luz solar nítida"
+    },
+    {
+      "id": "seo-2026-exp-028",
+      "slug": "mejores-serums-vitamina-c-estabilizada-calidad-precio",
+      "imageUrl": "/posts-images/seo-2026-exp-028.webp",
+      "sizeBytes": 18748,
+      "prompt": "Frasco airless blanco mate con gota dorada translúcida sobre plato de cerámica"
+    },
+    {
+      "id": "seo-2026-exp-029",
+      "slug": "kit-skincare-basico-viaje-equipaje-mano-avion",
+      "imageUrl": "/posts-images/seo-2026-exp-029.webp",
+      "sizeBytes": 25844,
+      "prompt": "Neceser transparente elegante con frascos travel size junto a pasaporte y maleta"
+    },
+    {
+      "id": "seo-2026-exp-030",
+      "slug": "mejores-limpiadores-faciales-suaves-sin-sulfatos",
+      "imageUrl": "/posts-images/seo-2026-exp-030.webp",
+      "sizeBytes": 20670,
+      "prompt": "Bomba dosificadora dispensando espuma fina blanca en lavabo de piedra"
+    },
+    {
+      "id": "seo-2026-exp-031",
+      "slug": "mejores-cremas-hidratantes-ceramidas-piel-sensible",
+      "imageUrl": "/posts-images/seo-2026-exp-031.webp",
+      "sizeBytes": 18296,
+      "prompt": "Tarro de crema blanca satinada con espátula cosmética metálica al lado"
+    },
+    {
+      "id": "seo-2026-exp-032",
+      "slug": "mejores-parches-hidrogel-ojeras-frio-descongestivo",
+      "imageUrl": "/posts-images/seo-2026-exp-032.webp",
+      "sizeBytes": 31092,
+      "prompt": "Mujer relajada con parches dorados de hidrogel bajo los ojos tomando té verde"
+    },
+    {
+      "id": "seo-2026-exp-033",
+      "slug": "mejores-aguas-micelares-desmaquillantes-ojos-sensibles",
+      "imageUrl": "/posts-images/seo-2026-exp-033.webp",
+      "sizeBytes": 19316,
+      "prompt": "Botella transparente minimalista con agua micelar junto a discos de algodón orgánico"
+    },
+    {
+      "id": "seo-2026-exp-034",
+      "slug": "set-cuidado-facial-regalo-mujer-rutina-completa",
+      "imageUrl": "/posts-images/seo-2026-exp-034.webp",
+      "sizeBytes": 22090,
+      "prompt": "Caja de regalo color crema con lazo satinado conteniendo accesorios faciales elegantes"
+    },
+    {
+      "id": "seo-2026-exp-035",
+      "slug": "mejores-balsamos-labiales-reparadores-noche-acido-hialuronico",
+      "imageUrl": "/posts-images/seo-2026-exp-035.webp",
+      "sizeBytes": 6798,
+      "prompt": "Pequeño tarro cosmético rosa pálido con aplicador de silicona sobre mesa blanca"
+    },
+    {
+      "id": "seo-2026-exp-036",
+      "slug": "skincare-masculino-minimalista-3-pasos-diarios",
+      "imageUrl": "/posts-images/seo-2026-exp-036.webp",
+      "sizeBytes": 25056,
+      "prompt": "Hombre joven frente a espejo de baño moderno aplicando crema facial ligera"
+    },
+    {
+      "id": "seo-2026-exp-037",
+      "slug": "evitar-irritacion-vellos-encarnados-despues-afeitado",
+      "imageUrl": "/posts-images/seo-2026-exp-037.webp",
+      "sizeBytes": 23600,
+      "prompt": "Hombre aplicando bálsamo calmante en línea de mandíbula tras afeitado limpio"
+    },
+    {
+      "id": "seo-2026-exp-038",
+      "slug": "cuidado-barba-hidratar-piel-debajo-sin-caspa",
+      "imageUrl": "/posts-images/seo-2026-exp-038.webp",
+      "sizeBytes": 20362,
+      "prompt": "Hombre con barba cuidada aplicando dos gotas de aceite hidratante en las manos"
+    },
+    {
+      "id": "seo-2026-exp-039",
+      "slug": "controlar-brillo-facial-poros-dilatados-hombres",
+      "imageUrl": "/posts-images/seo-2026-exp-039.webp",
+      "sizeBytes": 14484,
+      "prompt": "Hombre con rostro mate y aspecto fresco en oficina con iluminación natural"
+    },
+    {
+      "id": "seo-2026-exp-040",
+      "slug": "reducir-ojeras-bolsas-hombres-cansancio",
+      "imageUrl": "/posts-images/seo-2026-exp-040.webp",
+      "sizeBytes": 17246,
+      "prompt": "Hombre deslizando roll-on metálico frío debajo del ojo por la mañana"
+    },
+    {
+      "id": "seo-2026-exp-041",
+      "slug": "ejercicios-definir-mandibula-hombre-postura-lingual",
+      "imageUrl": "/posts-images/seo-2026-exp-041.webp",
+      "sizeBytes": 12732,
+      "prompt": "Perfil masculino definido con iluminación lateral destacando línea mandibular"
+    },
+    {
+      "id": "seo-2026-exp-042",
+      "slug": "hielo-facial-hombres-beneficios-desinflamar-rostro",
+      "imageUrl": "/posts-images/seo-2026-exp-042.webp",
+      "sizeBytes": 18876,
+      "prompt": "Hombre pasando rodillo frío de acero inoxidable por pómulo y mandíbula"
+    },
+    {
+      "id": "seo-2026-exp-043",
+      "slug": "protector-solar-hombres-sin-efecto-fantasma-barba",
+      "imageUrl": "/posts-images/seo-2026-exp-043.webp",
+      "sizeBytes": 17056,
+      "prompt": "Tubo oscuro minimalista de protector solar gel junto a toalla gris en baño"
+    },
+    {
+      "id": "seo-2026-exp-044",
+      "slug": "cuidado-piel-hombre-despues-entrenar-gimnasio",
+      "imageUrl": "/posts-images/seo-2026-exp-044.webp",
+      "sizeBytes": 27826,
+      "prompt": "Bolso deportivo abierto mostrando frasco compacto de limpiador facial y toalla limpia"
+    },
+    {
+      "id": "seo-2026-exp-045",
+      "slug": "exfoliacion-facial-masculina-frecuencia-correcta",
+      "imageUrl": "/posts-images/seo-2026-exp-045.webp",
+      "sizeBytes": 34000,
+      "prompt": "Hombre lavándose el rostro con agua fresca sobre lavabo oscuro"
+    },
+    {
+      "id": "seo-2026-exp-046",
+      "slug": "como-perfilar-barba-estilizar-rostro-segun-forma",
+      "imageUrl": "/posts-images/seo-2026-exp-046.webp",
+      "sizeBytes": 16086,
+      "prompt": "Hombre mirando espejo mientras delinea el borde inferior de la barba"
+    },
+    {
+      "id": "seo-2026-exp-047",
+      "slug": "rutina-nocturna-masculina-regeneracion-piel-faja",
+      "imageUrl": "/posts-images/seo-2026-exp-047.webp",
+      "sizeBytes": 13960,
+      "prompt": "Hombre aplicando crema nocturna ligera antes de dormir con luz cálida de lámpara"
+    },
+    {
+      "id": "seo-2026-exp-048",
+      "slug": "cuidado-labios-hombres-sin-brillo-grietas",
+      "imageUrl": "/posts-images/seo-2026-exp-048.webp",
+      "sizeBytes": 11446,
+      "prompt": "Bálsamo labial en barra negra mate sobre escritorio minimalista de madera"
+    },
+    {
+      "id": "seo-2026-exp-049",
+      "slug": "acne-adulto-en-hombres-causas-y-control-diario",
+      "imageUrl": "/posts-images/seo-2026-exp-049.webp",
+      "sizeBytes": 14206,
+      "prompt": "Hombre joven revisando piel limpia en espejo bien iluminado"
+    },
+    {
+      "id": "seo-2026-exp-050",
+      "slug": "cuidado-capilar-masculino-cuero-cabelludo-graso",
+      "imageUrl": "/posts-images/seo-2026-exp-050.webp",
+      "sizeBytes": 15648,
+      "prompt": "Cepillo masajeador negro junto a frasco de champú minimalista en ducha"
+    },
+    {
+      "id": "seo-2026-exp-051",
+      "slug": "como-elegir-perfume-masculino-fijacion-piel-hidratada",
+      "imageUrl": "/posts-images/seo-2026-exp-051.webp",
+      "sizeBytes": 19612,
+      "prompt": "Frasco de perfume elegante de vidrio oscuro sobre bandeja de piedra negra"
+    },
+    {
+      "id": "seo-2026-exp-052",
+      "slug": "cuidado-manos-unas-hombre-aspecto-profesional",
+      "imageUrl": "/posts-images/seo-2026-exp-052.webp",
+      "sizeBytes": 24772,
+      "prompt": "Manos masculinas cuidadas sosteniendo taza de café espresso sobre mesa de roble"
+    },
+    {
+      "id": "seo-2026-exp-053",
+      "slug": "skincare-hombre-despues-de-los-35-primeras-arrugas",
+      "imageUrl": "/posts-images/seo-2026-exp-053.webp",
+      "sizeBytes": 14624,
+      "prompt": "Hombre de 38 años sonriendo al natural con buena textura de piel"
+    },
+    {
+      "id": "seo-2026-exp-054",
+      "slug": "ducha-tibia-vs-fria-impacto-piel-masculina",
+      "imageUrl": "/posts-images/seo-2026-exp-054.webp",
+      "sizeBytes": 16736,
+      "prompt": "Vapor suave en ducha moderna de cristal con toalla gris doblada"
+    },
+    {
+      "id": "seo-2026-exp-055",
+      "slug": "errores-comunes-hombre-usar-jabon-cuerpo-en-rostro",
+      "imageUrl": "/posts-images/seo-2026-exp-055.webp",
+      "sizeBytes": 14758,
+      "prompt": "Jabón en barra descartado frente a botella minimalista de gel facial limpio"
+    },
+    {
+      "id": "seo-2026-exp-056",
+      "slug": "mejores-kits-skincare-masculino-principiantes",
+      "imageUrl": "/posts-images/seo-2026-exp-056.webp",
+      "sizeBytes": 10472,
+      "prompt": "Set de tres envases negros y gris pizarra ordenados en estante de baño"
+    },
+    {
+      "id": "seo-2026-exp-057",
+      "slug": "mejores-recortadoras-barba-precision-contornos",
+      "imageUrl": "/posts-images/seo-2026-exp-057.webp",
+      "sizeBytes": 43090,
+      "prompt": "Recortadora metálica mate junto a cepillo limpiador sobre toalla oscura"
+    },
+    {
+      "id": "seo-2026-exp-058",
+      "slug": "mejores-fajas-faciales-para-hombre-menton-papada",
+      "imageUrl": "/posts-images/seo-2026-exp-058.webp",
+      "sizeBytes": 14212,
+      "prompt": "Hombre probando ajuste cómodo de faja facial negra ergonómica en casa"
+    },
+    {
+      "id": "seo-2026-exp-059",
+      "slug": "mejores-hidratantes-matificantes-hombre-piel-grasa",
+      "imageUrl": "/posts-images/seo-2026-exp-059.webp",
+      "sizeBytes": 5332,
+      "prompt": "Tubo gris minimalista con pequeña porción de gel transparente en dedo"
+    },
+    {
+      "id": "seo-2026-exp-060",
+      "slug": "mejores-aceites-para-barba-naturales-sin-tapar-poros",
+      "imageUrl": "/posts-images/seo-2026-exp-060.webp",
+      "sizeBytes": 23078,
+      "prompt": "Frasco cuentagotas oscuro con aceite dorado sobre madera de nogal"
+    },
+    {
+      "id": "seo-2026-exp-061",
+      "slug": "mejores-desodorantes-naturales-hombre-sin-manchas",
+      "imageUrl": "/posts-images/seo-2026-exp-061.webp",
+      "sizeBytes": 10486,
+      "prompt": "Envase cilíndrico minimalista junto a camisa blanca impecable doblada"
+    },
+    {
+      "id": "seo-2026-exp-062",
+      "slug": "mejores-neceseres-viaje-hombre-impermeables",
+      "imageUrl": "/posts-images/seo-2026-exp-062.webp",
+      "sizeBytes": 22540,
+      "prompt": "Neceser negro abierto sobre cama mostrando artículos de aseo ordenados"
+    },
+    {
+      "id": "seo-2026-exp-063",
+      "slug": "mejores-exfoliantes-corporales-hombre-espalda-brazos",
+      "imageUrl": "/posts-images/seo-2026-exp-063.webp",
+      "sizeBytes": 11526,
+      "prompt": "Botella grande minimalista en repisa de ducha con azulejos gris oscuro"
+    },
+    {
+      "id": "seo-2026-exp-064",
+      "slug": "mejores-rasuradoras-clasicas-safety-razor-vs-cartucho",
+      "imageUrl": "/posts-images/seo-2026-exp-064.webp",
+      "sizeBytes": 12964,
+      "prompt": "Rastrillo clásico cromado sobre soporte metálico en baño minimalista"
+    },
+    {
+      "id": "seo-2026-exp-065",
+      "slug": "regalos-cuidado-personal-masculino-dia-del-padre",
+      "imageUrl": "/posts-images/seo-2026-exp-065.webp",
+      "sizeBytes": 24998,
+      "prompt": "Caja de regalo negra mate elegante con productos masculinos en interior"
+    },
+    {
+      "id": "seo-2026-exp-066",
+      "slug": "gua-sha-como-usar-correctamente-angulos-presion",
+      "imageUrl": "/posts-images/seo-2026-exp-066.webp",
+      "sizeBytes": 13120,
+      "prompt": "Mujer deslizando piedra gua sha verde jade a lo largo de la mandíbula con aceite facial"
+    },
+    {
+      "id": "seo-2026-exp-067",
+      "slug": "rodillo-jade-vs-gua-sha-diferencias-resultados",
+      "imageUrl": "/posts-images/seo-2026-exp-067.webp",
+      "sizeBytes": 30492,
+      "prompt": "Rodillo de cuarzo rosa y piedra gua sha colocados lado a lado sobre toalla blanca"
+    },
+    {
+      "id": "seo-2026-exp-068",
+      "slug": "crioterapia-facial-ice-roller-beneficios-piel",
+      "imageUrl": "/posts-images/seo-2026-exp-068.webp",
+      "sizeBytes": 14594,
+      "prompt": "Mujer aplicando rodillo frío escarchado en contorno de ojos por la mañana"
+    },
+    {
+      "id": "seo-2026-exp-069",
+      "slug": "terapia-luz-led-facial-roja-vs-azul-evidencia",
+      "imageUrl": "/posts-images/seo-2026-exp-069.webp",
+      "sizeBytes": 18310,
+      "prompt": "Mujer descansando en sofá con máscara de luz LED roja suave en ambiente relajado"
+    },
+    {
+      "id": "seo-2026-exp-070",
+      "slug": "microcorriente-facial-como-funciona-contraindicaciones",
+      "imageUrl": "/posts-images/seo-2026-exp-070.webp",
+      "sizeBytes": 12242,
+      "prompt": "Dispositivo facial ergonómico con dos esferas metálicas junto a tubo de gel"
+    },
+    {
+      "id": "seo-2026-exp-071",
+      "slug": "funda-almohada-seda-previene-arrugas-sueno-cabello",
+      "imageUrl": "/posts-images/seo-2026-exp-071.webp",
+      "sizeBytes": 12322,
+      "prompt": "Almohada cubierta con funda de seda color champán sobre cama luminosa"
+    },
+    {
+      "id": "seo-2026-exp-072",
+      "slug": "vaporizador-facial-en-casa-cuando-usarlo-y-cuando-no",
+      "imageUrl": "/posts-images/seo-2026-exp-072.webp",
+      "sizeBytes": 18050,
+      "prompt": "Vapor suave saliendo de difusor facial elegante sobre mesa de spa en casa"
+    },
+    {
+      "id": "seo-2026-exp-073",
+      "slug": "como-limpiar-desinfectar-herramientas-faciales-casa",
+      "imageUrl": "/posts-images/seo-2026-exp-073.webp",
+      "sizeBytes": 26944,
+      "prompt": "Herramientas faciales limpias secándose sobre paño de microfibra blanco impecable"
+    },
+    {
+      "id": "seo-2026-exp-074",
+      "slug": "rutina-spa-dominical-en-casa-45-minutos-reseteo",
+      "imageUrl": "/posts-images/seo-2026-exp-074.webp",
+      "sizeBytes": 22092,
+      "prompt": "Ambiente cálido de baño con vela encendida, toalla enrollada y taza de infusión"
+    },
+    {
+      "id": "seo-2026-exp-075",
+      "slug": "cepillado-en-seco-corporal-dry-brushing-circulacion",
+      "imageUrl": "/posts-images/seo-2026-exp-075.webp",
+      "sizeBytes": 34284,
+      "prompt": "Cepillo de madera con cerdas naturales apoyado sobre toalla de lino beige"
+    },
+    {
+      "id": "seo-2026-exp-076",
+      "slug": "postura-dormir-boca-arriba-evitar-asimetria-facial",
+      "imageUrl": "/posts-images/seo-2026-exp-076.webp",
+      "sizeBytes": 11964,
+      "prompt": "Mujer durmiendo cómodamente boca arriba sobre almohada ergonómica blanca"
+    },
+    {
+      "id": "seo-2026-exp-077",
+      "slug": "aromaterapia-relajacion-nocturna-reducir-cortisol-piel",
+      "imageUrl": "/posts-images/seo-2026-exp-077.webp",
+      "sizeBytes": 16124,
+      "prompt": "Difusor de cerámica blanca emitiendo bruma aromática en mesita de noche"
+    },
+    {
+      "id": "seo-2026-exp-078",
+      "slug": "masaje-cuero-cabelludo-estimular-crecimiento-tension",
+      "imageUrl": "/posts-images/seo-2026-exp-078.webp",
+      "sizeBytes": 16986,
+      "prompt": "Mujer realizando masaje circular relajante en sienes y cuero cabelludo"
+    },
+    {
+      "id": "seo-2026-exp-079",
+      "slug": "hidratacion-corporal-en-piel-humeda-efecto-satinado",
+      "imageUrl": "/posts-images/seo-2026-exp-079.webp",
+      "sizeBytes": 13460,
+      "prompt": "Mujer aplicando crema corporal hidratante en brazo con luz suave de baño"
+    },
+    {
+      "id": "seo-2026-exp-080",
+      "slug": "bano-pies-sales-epsom-recuperacion-dias-largos",
+      "imageUrl": "/posts-images/seo-2026-exp-080.webp",
+      "sizeBytes": 34298,
+      "prompt": "Recipiente de madera con agua tibia, sales blancas y hojas frescas de eucalipto"
+    },
+    {
+      "id": "seo-2026-exp-081",
+      "slug": "respiracion-diafragmatica-antes-dormir-descanso-facial",
+      "imageUrl": "/posts-images/seo-2026-exp-081.webp",
+      "sizeBytes": 16028,
+      "prompt": "Mujer practicando respiración tranquila sentada en cama antes de acostarse"
+    },
+    {
+      "id": "seo-2026-exp-082",
+      "slug": "como-armar-rincon-autocuidado-espacio-pequeno",
+      "imageUrl": "/posts-images/seo-2026-exp-082.webp",
+      "sizeBytes": 22116,
+      "prompt": "Esquina de dormitorio ordenada con espejo LED, bandeja de bambú y frascos"
+    },
+    {
+      "id": "seo-2026-exp-083",
+      "slug": "mejores-piedras-gua-sha-acero-inoxidable-vs-cuarzo",
+      "imageUrl": "/posts-images/seo-2026-exp-083.webp",
+      "sizeBytes": 12878,
+      "prompt": "Gua Sha plateada de acero inoxidable junto a piedra de cuarzo rosa sobre mármol"
+    },
+    {
+      "id": "seo-2026-exp-084",
+      "slug": "mejores-mascaras-led-faciales-casa-que-revisar",
+      "imageUrl": "/posts-images/seo-2026-exp-084.webp",
+      "sizeBytes": 10926,
+      "prompt": "Máscara facial LED blanca elegante sobre mesa de tocador minimalista"
+    },
+    {
+      "id": "seo-2026-exp-085",
+      "slug": "mejores-fundas-almohada-seda-morera-autentica",
+      "imageUrl": "/posts-images/seo-2026-exp-085.webp",
+      "sizeBytes": 18142,
+      "prompt": "Detalle macro de tejido brillante y suave de seda natural doblada"
+    },
+    {
+      "id": "seo-2026-exp-086",
+      "slug": "mejores-espejos-maquillaje-luz-led-tocador",
+      "imageUrl": "/posts-images/seo-2026-exp-086.webp",
+      "sizeBytes": 14520,
+      "prompt": "Espejo redondo iluminado sobre tocador blanco limpio con luz cálida y fría"
+    },
+    {
+      "id": "seo-2026-exp-087",
+      "slug": "mejores-ice-rollers-crioterapia-facial-casa",
+      "imageUrl": "/posts-images/seo-2026-exp-087.webp",
+      "sizeBytes": 29642,
+      "prompt": "Rodillo facial metálico frío con condensación sutil sobre piedra gris"
+    },
+    {
+      "id": "seo-2026-exp-088",
+      "slug": "mejores-bandas-vinchas-skincare-lavar-rostro",
+      "imageUrl": "/posts-images/seo-2026-exp-088.webp",
+      "sizeBytes": 17100,
+      "prompt": "Diadema de felpa beige suave y muñequeras dobladas sobre bandeja blanca"
+    },
+    {
+      "id": "seo-2026-exp-089",
+      "slug": "mejores-cepillos-limpieza-facial-silicona-vs-manual",
+      "imageUrl": "/posts-images/seo-2026-exp-089.webp",
+      "sizeBytes": 17334,
+      "prompt": "Dispositivo compacto ovalado de silicona rosa pastel junto a gel limpiador"
+    },
+    {
+      "id": "seo-2026-exp-090",
+      "slug": "mejores-organizadores-skincare-bano-humedad",
+      "imageUrl": "/posts-images/seo-2026-exp-090.webp",
+      "sizeBytes": 24254,
+      "prompt": "Organizador transparente impecable con sérums y cremas ordenados por tamaño"
+    },
+    {
+      "id": "seo-2026-exp-091",
+      "slug": "notificacion-sanitaria-obligatoria-digemid-peru-cosmeticos",
+      "imageUrl": "/posts-images/seo-2026-exp-091.webp",
+      "sizeBytes": 18108,
+      "prompt": "Emprendedora revisando documentos regulatorios y muestras cosméticas en escritorio"
+    },
+    {
+      "id": "seo-2026-exp-092",
+      "slug": "registro-marca-indecopi-paso-a-paso-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-092.webp",
+      "sizeBytes": 26232,
+      "prompt": "Laptop mostrando diseño de logotipo limpio junto a libreta de apuntes de marca"
+    },
+    {
+      "id": "seo-2026-exp-093",
+      "slug": "maquila-cosmetica-vs-marca-blanca-cual-conviene",
+      "imageUrl": "/posts-images/seo-2026-exp-093.webp",
+      "sizeBytes": 19292,
+      "prompt": "Muestras de frascos cosméticos sin etiqueta alineados en laboratorio limpio"
+    },
+    {
+      "id": "seo-2026-exp-094",
+      "slug": "calcular-margen-ganancia-pricing-productos-belleza-d2c",
+      "imageUrl": "/posts-images/seo-2026-exp-094.webp",
+      "sizeBytes": 24144,
+      "prompt": "Calculadora, laptop con hoja de costos y caja de producto cosmético sobre escritorio"
+    },
+    {
+      "id": "seo-2026-exp-095",
+      "slug": "logistica-envios-lima-provincias-ecommerce-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-095.webp",
+      "sizeBytes": 23036,
+      "prompt": "Cajas de envío listas con etiquetas ordenadas sobre mesa de despacho"
+    },
+    {
+      "id": "seo-2026-exp-096",
+      "slug": "fotografia-producto-cosmetico-en-casa-smartphone",
+      "imageUrl": "/posts-images/seo-2026-exp-096.webp",
+      "sizeBytes": 20082,
+      "prompt": "Set casero con cartulina beige, luz de ventana y smartphone fotografiando frasco"
+    },
+    {
+      "id": "seo-2026-exp-097",
+      "slug": "email-marketing-klaviyo-ecommerce-belleza-flujos",
+      "imageUrl": "/posts-images/seo-2026-exp-097.webp",
+      "sizeBytes": 23918,
+      "prompt": "Pantalla de portátil mostrando esquema visual de automatización de correos"
+    },
+    {
+      "id": "seo-2026-exp-098",
+      "slug": "aumentar-recompra-ltv-clientes-skincare",
+      "imageUrl": "/posts-images/seo-2026-exp-098.webp",
+      "sizeBytes": 22596,
+      "prompt": "Cliente abriendo segundo pedido con tarjeta personalizada de descuento"
+    },
+    {
+      "id": "seo-2026-exp-099",
+      "slug": "como-manejar-devoluciones-reclamos-ecommerce-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-099.webp",
+      "sizeBytes": 20090,
+      "prompt": "Emprendedora respondiendo amablemente mensaje de atención al cliente en portátil"
+    },
+    {
+      "id": "seo-2026-exp-100",
+      "slug": "pago-contraentrega-vs-prepago-yape-plin-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-100.webp",
+      "sizeBytes": 16646,
+      "prompt": "Smartphone mostrando pantalla de pago confirmado junto a paquete listo"
+    },
+    {
+      "id": "seo-2026-exp-101",
+      "slug": "etiquetado-obligatorio-productos-cosmeticos-inci",
+      "imageUrl": "/posts-images/seo-2026-exp-101.webp",
+      "sizeBytes": 17524,
+      "prompt": "Reverso de caja cosmética mostrando tipografía nítida con ingredientes y símbolos"
+    },
+    {
+      "id": "seo-2026-exp-102",
+      "slug": "construir-comunidad-antes-lanzar-marca-belleza",
+      "imageUrl": "/posts-images/seo-2026-exp-102.webp",
+      "sizeBytes": 16962,
+      "prompt": "Creadora grabando detrás de cámaras de muestras de producto con libreta"
+    },
+    {
+      "id": "seo-2026-exp-103",
+      "slug": "como-elegir-envases-cosmeticos-airless-vidrio-pet",
+      "imageUrl": "/posts-images/seo-2026-exp-103.webp",
+      "sizeBytes": 12308,
+      "prompt": "Tres envases vacíos diferentes: airless blanco, vidrio ámbar y tubo aluminio"
+    },
+    {
+      "id": "seo-2026-exp-104",
+      "slug": "pruebas-estabilidad-cosmetica-vida-util-producto",
+      "imageUrl": "/posts-images/seo-2026-exp-104.webp",
+      "sizeBytes": 14898,
+      "prompt": "Muestras de crema en frascos de prueba etiquetados con fechas en estante"
+    },
+    {
+      "id": "seo-2026-exp-105",
+      "slug": "bundles-kits-aumentar-ticket-promedio-aov-belleza",
+      "imageUrl": "/posts-images/seo-2026-exp-105.webp",
+      "sizeBytes": 21516,
+      "prompt": "Tres productos complementarios agrupados en caja elegante sobre fondo crema"
+    },
+    {
+      "id": "seo-2026-exp-106",
+      "slug": "trabajar-con-microinfluencers-belleza-sin-regalar-stock",
+      "imageUrl": "/posts-images/seo-2026-exp-106.webp",
+      "sizeBytes": 26088,
+      "prompt": "Cajas PR personalizadas listas con tarjeta escrita a mano sobre mesa"
+    },
+    {
+      "id": "seo-2026-exp-107",
+      "slug": "estrategia-lanzamiento-producto-belleza-30-dias",
+      "imageUrl": "/posts-images/seo-2026-exp-107.webp",
+      "sizeBytes": 16628,
+      "prompt": "Calendario mensual en escritorio junto a prototipo de producto cosmético"
+    },
+    {
+      "id": "seo-2026-exp-108",
+      "slug": "sostenibilidad-real-packaging-belleza-sin-greenwashing",
+      "imageUrl": "/posts-images/seo-2026-exp-108.webp",
+      "sizeBytes": 11060,
+      "prompt": "Empaque minimalista de cartón kraft certificado con sello limpio y papel seda"
+    },
+    {
+      "id": "seo-2026-exp-109",
+      "slug": "como-redactar-fichas-producto-belleza-que-convierten",
+      "imageUrl": "/posts-images/seo-2026-exp-109.webp",
+      "sizeBytes": 18658,
+      "prompt": "Portátil mostrando ficha limpia de producto cosmético con foto y viñetas claras"
+    },
+    {
+      "id": "seo-2026-exp-110",
+      "slug": "como-validar-nicho-belleza-unisex-masculino-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-110.webp",
+      "sizeBytes": 16574,
+      "prompt": "Productos minimalistas de estética unisex en colores neutros piedra y arena"
+    },
+    {
+      "id": "seo-2026-exp-111",
+      "slug": "shopify-vs-tiendanube-vs-woocommerce-peru-2026",
+      "imageUrl": "/posts-images/seo-2026-exp-111.webp",
+      "sizeBytes": 21856,
+      "prompt": "Dos pantallas mostrando panel de tienda online limpia con estadísticas de ventas"
+    },
+    {
+      "id": "seo-2026-exp-112",
+      "slug": "mejores-pasarelas-pago-peru-culqi-niubiz-izipay-mercadopago",
+      "imageUrl": "/posts-images/seo-2026-exp-112.webp",
+      "sizeBytes": 17282,
+      "prompt": "Tarjeta bancaria junto a teléfono móvil en proceso de checkout seguro"
+    },
+    {
+      "id": "seo-2026-exp-113",
+      "slug": "mejores-apps-shopify-para-marcas-de-belleza",
+      "imageUrl": "/posts-images/seo-2026-exp-113.webp",
+      "sizeBytes": 11014,
+      "prompt": "Interfaz de tienda online mostrando sección de reseñas verificadas con estrellas"
+    },
+    {
+      "id": "seo-2026-exp-114",
+      "slug": "mejores-proveedores-cajas-personalizadas-peru-ecommerce",
+      "imageUrl": "/posts-images/seo-2026-exp-114.webp",
+      "sizeBytes": 24170,
+      "prompt": "Pila de cajas plegadas de cartón microcorrugado listas para armar"
+    },
+    {
+      "id": "seo-2026-exp-115",
+      "slug": "mejores-plataformas-email-marketing-d2c-klaviyo-brevo",
+      "imageUrl": "/posts-images/seo-2026-exp-115.webp",
+      "sizeBytes": 21088,
+      "prompt": "Escritorio con café y pantalla abierta de editor de boletín minimalista"
+    },
+    {
+      "id": "seo-2026-exp-116",
+      "slug": "mejores-etiquetadoras-termicas-envios-ecommerce",
+      "imageUrl": "/posts-images/seo-2026-exp-116.webp",
+      "sizeBytes": 11668,
+      "prompt": "Impresora térmica compacta imprimiendo etiqueta de envío adhesiva limpia"
+    },
+    {
+      "id": "seo-2026-exp-117",
+      "slug": "mejores-estudios-caja-luz-fotografia-producto-mesa",
+      "imageUrl": "/posts-images/seo-2026-exp-117.webp",
+      "sizeBytes": 14232,
+      "prompt": "Mini estudio fotográfico iluminado con producto cosmético en el centro"
+    },
+    {
+      "id": "seo-2026-exp-118",
+      "slug": "mejores-herramientas-encuestas-nps-postventa-ecommerce",
+      "imageUrl": "/posts-images/seo-2026-exp-118.webp",
+      "sizeBytes": 15502,
+      "prompt": "Teléfono móvil mostrando encuesta rápida de 5 estrellas con comentario positivo"
+    },
+    {
+      "id": "seo-2026-exp-119",
+      "slug": "mejores-cintas-sellado-ecologicas-papel-kraft-pedidos",
+      "imageUrl": "/posts-images/seo-2026-exp-119.webp",
+      "sizeBytes": 17308,
+      "prompt": "Rollo de cinta kraft marrón sobre caja cerrada con tijeras doradas al lado"
+    },
+    {
+      "id": "seo-2026-exp-120",
+      "slug": "mejores-sistemas-facturacion-electronica-sunat-ecommerce",
+      "imageUrl": "/posts-images/seo-2026-exp-120.webp",
+      "sizeBytes": 22846,
+      "prompt": "Factura digital limpia visualizada en tablet junto a paquete preparado"
+    },
+    {
+      "id": "seo-2026-exp-121",
+      "slug": "ruc-10-vs-ruc-20-peru-cuando-constituir-empresa",
+      "imageUrl": "/posts-images/seo-2026-exp-121.webp",
+      "sizeBytes": 20642,
+      "prompt": "Emprendedora revisando documentos legales en cafetería tranquila con laptop"
+    },
+    {
+      "id": "seo-2026-exp-122",
+      "slug": "separar-finanzas-personales-del-negocio-cuenta-propia",
+      "imageUrl": "/posts-images/seo-2026-exp-122.webp",
+      "sizeBytes": 17906,
+      "prompt": "Dos libretas y tarjetas organizadas por separado en escritorio luminoso"
+    },
+    {
+      "id": "seo-2026-exp-123",
+      "slug": "gestion-inventario-stock-minimo-sin-quiebres",
+      "imageUrl": "/posts-images/seo-2026-exp-123.webp",
+      "sizeBytes": 26772,
+      "prompt": "Estantería ordenada de productos con códigos de barras y tablet de inventario"
+    },
+    {
+      "id": "seo-2026-exp-124",
+      "slug": "como-importar-insumos-china-alibaba-pequenos-lotes",
+      "imageUrl": "/posts-images/seo-2026-exp-124.webp",
+      "sizeBytes": 20382,
+      "prompt": "Cajas de muestras internacionales abiertas sobre mesa de trabajo"
+    },
+    {
+      "id": "seo-2026-exp-125",
+      "slug": "como-negociar-minimos-moq-con-proveedores",
+      "imageUrl": "/posts-images/seo-2026-exp-125.webp",
+      "sizeBytes": 25790,
+      "prompt": "Reunión de trabajo con muestras de materiales y libreta de acuerdos"
+    },
+    {
+      "id": "seo-2026-exp-126",
+      "slug": "whatsapp-business-catalogo-respuestas-rapidas-ventas",
+      "imageUrl": "/posts-images/seo-2026-exp-126.webp",
+      "sizeBytes": 20942,
+      "prompt": "Smartphone sobre escritorio mostrando interfaz limpia de chat empresarial"
+    },
+    {
+      "id": "seo-2026-exp-127",
+      "slug": "flujo-de-caja-mensual-emprendedores-prever-liquidez",
+      "imageUrl": "/posts-images/seo-2026-exp-127.webp",
+      "sizeBytes": 27450,
+      "prompt": "Gráfico financiero sencillo en pantalla de portátil junto a taza de té"
+    },
+    {
+      "id": "seo-2026-exp-128",
+      "slug": "delegar-primeras-tareas-emprendimiento-cuando-contratar",
+      "imageUrl": "/posts-images/seo-2026-exp-128.webp",
+      "sizeBytes": 22054,
+      "prompt": "Dos personas colaborando con laptop y cajas de pedidos en estudio luminoso"
+    },
+    {
+      "id": "seo-2026-exp-129",
+      "slug": "manejo-tiempo-emprendedora-creadora-bloques-foco",
+      "imageUrl": "/posts-images/seo-2026-exp-129.webp",
+      "sizeBytes": 17736,
+      "prompt": "Agenda semanal abierta con marcadores pastel y café sobre mesa blanca"
+    },
+    {
+      "id": "seo-2026-exp-130",
+      "slug": "como-fijar-metas-trimestrales-okr-negocio-pequeno",
+      "imageUrl": "/posts-images/seo-2026-exp-130.webp",
+      "sizeBytes": 15560,
+      "prompt": "Pizarra limpia de oficina con tres objetivos claros escritos a mano"
+    },
+    {
+      "id": "seo-2026-exp-131",
+      "slug": "errores-fijar-precios-descuentos-excesivos-marca",
+      "imageUrl": "/posts-images/seo-2026-exp-131.webp",
+      "sizeBytes": 10114,
+      "prompt": "Etiqueta elegante minimalista sobre caja de producto sin tachones rojos"
+    },
+    {
+      "id": "seo-2026-exp-132",
+      "slug": "atencion-al-cliente-postventa-convertir-queja-en-fan",
+      "imageUrl": "/posts-images/seo-2026-exp-132.webp",
+      "sizeBytes": 14518,
+      "prompt": "Nota escrita a mano de disculpa y obsequio pequeño junto a caja de envío"
+    },
+    {
+      "id": "seo-2026-exp-133",
+      "slug": "como-elegir-socio-comercial-acuerdos-claros-inicio",
+      "imageUrl": "/posts-images/seo-2026-exp-133.webp",
+      "sizeBytes": 15880,
+      "prompt": "Dos manos estrechándose sobre mesa de madera con contrato limpio"
+    },
+    {
+      "id": "seo-2026-exp-134",
+      "slug": "sindrome-impostor-al-pasar-de-creadora-a-empresaria",
+      "imageUrl": "/posts-images/seo-2026-exp-134.webp",
+      "sizeBytes": 19068,
+      "prompt": "Mujer emprendedora mirando por ventana con expresión segura y serena"
+    },
+    {
+      "id": "seo-2026-exp-135",
+      "slug": "regimen-tributario-mype-vs-rer-peru-cual-conviene",
+      "imageUrl": "/posts-images/seo-2026-exp-135.webp",
+      "sizeBytes": 15790,
+      "prompt": "Documentos contables ordenados en carpeta beige sobre escritorio de oficina"
+    },
+    {
+      "id": "seo-2026-exp-136",
+      "slug": "como-calcular-punto-de-equilibrio-emprendimiento",
+      "imageUrl": "/posts-images/seo-2026-exp-136.webp",
+      "sizeBytes": 26450,
+      "prompt": "Gráfico ascendente limpio en cuaderno de apuntes con bolígrafo dorado"
+    },
+    {
+      "id": "seo-2026-exp-137",
+      "slug": "networking-autentico-para-fundadoras-eventos-alianzas",
+      "imageUrl": "/posts-images/seo-2026-exp-137.webp",
+      "sizeBytes": 25148,
+      "prompt": "Dos emprendedoras conversando con entusiasmo en evento luminoso con café"
+    },
+    {
+      "id": "seo-2026-exp-138",
+      "slug": "como-proteger-propiedad-intelectual-disenos-fotos",
+      "imageUrl": "/posts-images/seo-2026-exp-138.webp",
+      "sizeBytes": 27870,
+      "prompt": "Cámara fotográfica y archivos organizados en pantalla de computadora"
+    },
+    {
+      "id": "seo-2026-exp-139",
+      "slug": "preparar-negocio-para-campanas-pico-black-friday-navidad",
+      "imageUrl": "/posts-images/seo-2026-exp-139.webp",
+      "sizeBytes": 27248,
+      "prompt": "Almacén pequeño ordenado con cajas listas y calendario marcado en rojo"
+    },
+    {
+      "id": "seo-2026-exp-140",
+      "slug": "mejores-herramientas-gestion-tareas-pymes-notion-asana",
+      "imageUrl": "/posts-images/seo-2026-exp-140.webp",
+      "sizeBytes": 23552,
+      "prompt": "Laptop mostrando tablero limpio tipo kanban con columnas de tareas"
+    },
+    {
+      "id": "seo-2026-exp-141",
+      "slug": "mejores-softwares-contabilidad-inventario-pymes-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-141.webp",
+      "sizeBytes": 19742,
+      "prompt": "Tablet sobre mostrador mostrando niveles de stock en verde"
+    },
+    {
+      "id": "seo-2026-exp-142",
+      "slug": "mejores-bancos-cuentas-empresa-cero-comisiones-peru",
+      "imageUrl": "/posts-images/seo-2026-exp-142.webp",
+      "sizeBytes": 17566,
+      "prompt": "Tarjeta corporativa minimalista sobre portátil plateado en oficina"
+    },
+    {
+      "id": "seo-2026-exp-143",
+      "slug": "mejores-crm-whatsapp-para-equipos-ventas-pequenos",
+      "imageUrl": "/posts-images/seo-2026-exp-143.webp",
+      "sizeBytes": 21148,
+      "prompt": "Monitor de escritorio con bandeja unificada de mensajes de clientes"
+    },
+    {
+      "id": "seo-2026-exp-144",
+      "slug": "mejores-sillas-ergonomicas-escritorio-home-office",
+      "imageUrl": "/posts-images/seo-2026-exp-144.webp",
+      "sizeBytes": 30502,
+      "prompt": "Escritorio ordenado en casa con silla ergonómica gris claro y luz natural"
+    },
+    {
+      "id": "seo-2026-exp-145",
+      "slug": "mejores-libros-emprendimiento-branding-finanzas-practicos",
+      "imageUrl": "/posts-images/seo-2026-exp-145.webp",
+      "sizeBytes": 18150,
+      "prompt": "Pila curada de 5 libros de negocios con tapas neutras sobre mesa de madera"
+    },
+    {
+      "id": "seo-2026-exp-146",
+      "slug": "seo-para-ecommerce-belleza-categorias-fichas-producto",
+      "imageUrl": "/posts-images/seo-2026-exp-146.webp",
+      "sizeBytes": 24680,
+      "prompt": "Portátil mostrando gráfico ascendente de tráfico orgánico en buscador"
+    },
+    {
+      "id": "seo-2026-exp-147",
+      "slug": "meta-ads-campanas-advantage-plus-shopping-d2c",
+      "imageUrl": "/posts-images/seo-2026-exp-147.webp",
+      "sizeBytes": 18380,
+      "prompt": "Pantalla de administrador de anuncios con métricas limpias de retorno"
+    },
+    {
+      "id": "seo-2026-exp-148",
+      "slug": "calcular-roas-equilibrio-cpa-maximo-rentable",
+      "imageUrl": "/posts-images/seo-2026-exp-148.webp",
+      "sizeBytes": 21666,
+      "prompt": "Hoja de cálculo limpia en pantalla con indicadores verdes de rentabilidad"
+    },
+    {
+      "id": "seo-2026-exp-149",
+      "slug": "google-shopping-para-marcas-cuidado-personal",
+      "imageUrl": "/posts-images/seo-2026-exp-149.webp",
+      "sizeBytes": 17208,
+      "prompt": "Smartphone mostrando resultados visuales de compra con precios y estrellas"
+    },
+    {
+      "id": "seo-2026-exp-150",
+      "slug": "embudos-venta-whatsapp-desde-anuncios-meta",
+      "imageUrl": "/posts-images/seo-2026-exp-150.webp",
+      "sizeBytes": 24506,
+      "prompt": "Flujo dibujado en libreta mostrando anuncio, chat y confirmación de compra"
+    },
+    {
+      "id": "seo-2026-exp-151",
+      "slug": "cro-ficha-producto-elementos-suben-tasa-conversion",
+      "imageUrl": "/posts-images/seo-2026-exp-151.webp",
+      "sizeBytes": 12412,
+      "prompt": "Vista móvil de tienda online limpia con botón de compra destacado"
+    },
+    {
+      "id": "seo-2026-exp-152",
+      "slug": "recuperar-carritos-abandonados-secuencia-3-mensajes",
+      "imageUrl": "/posts-images/seo-2026-exp-152.webp",
+      "sizeBytes": 13576,
+      "prompt": "Notificación amigable de carrito pendiente en pantalla de teléfono"
+    },
+    {
+      "id": "seo-2026-exp-153",
+      "slug": "programas-fidelizacion-puntos-referidos-marcas-d2c",
+      "imageUrl": "/posts-images/seo-2026-exp-153.webp",
+      "sizeBytes": 12472,
+      "prompt": "Dos tarjetas elegantes de recomendación sobre caja de producto cerrada"
+    },
+    {
+      "id": "seo-2026-exp-154",
+      "slug": "google-analytics-4-eventos-clave-tienda-online",
+      "imageUrl": "/posts-images/seo-2026-exp-154.webp",
+      "sizeBytes": 19550,
+      "prompt": "Panel de analítica web mostrando embudo de conversión por etapas"
+    },
+    {
+      "id": "seo-2026-exp-155",
+      "slug": "como-hacer-pruebas-ab-creativos-pagina-venta",
+      "imageUrl": "/posts-images/seo-2026-exp-155.webp",
+      "sizeBytes": 17896,
+      "prompt": "Dos diseños comparativos lado a lado etiquetados A y B en monitor"
+    },
+    {
+      "id": "seo-2026-exp-156",
+      "slug": "utm-parameters-rastrear-ventas-reales-redes",
+      "imageUrl": "/posts-images/seo-2026-exp-156.webp",
+      "sizeBytes": 21512,
+      "prompt": "Barra de direcciones limpia en navegador con parámetros ordenados"
+    },
+    {
+      "id": "seo-2026-exp-157",
+      "slug": "posicionamiento-de-marca-premium-vs-masivo",
+      "imageUrl": "/posts-images/seo-2026-exp-157.webp",
+      "sizeBytes": 25218,
+      "prompt": "Producto cosmético iluminado con luz lateral dramática sobre piedra travertino"
+    },
+    {
+      "id": "seo-2026-exp-158",
+      "slug": "google-business-profile-tiendas-showroom-local",
+      "imageUrl": "/posts-images/seo-2026-exp-158.webp",
+      "sizeBytes": 17230,
+      "prompt": "Mapa en smartphone mostrando ficha de negocio verificada con 5 estrellas"
+    },
+    {
+      "id": "seo-2026-exp-159",
+      "slug": "mejores-herramientas-seo-palabras-clave-ecommerce",
+      "imageUrl": "/posts-images/seo-2026-exp-159.webp",
+      "sizeBytes": 13344,
+      "prompt": "Pantalla de computadora mostrando tabla limpia de palabras clave y volumen"
+    },
+    {
+      "id": "seo-2026-exp-160",
+      "slug": "mejores-constructores-landing-pages-alta-conversion",
+      "imageUrl": "/posts-images/seo-2026-exp-160.webp",
+      "sizeBytes": 22980,
+      "prompt": "Editor visual arrastrar-y-soltar de página web en monitor ancho"
+    },
+    {
+      "id": "seo-2026-exp-161",
+      "slug": "mejores-herramientas-mapas-calor-grabacion-sesiones",
+      "imageUrl": "/posts-images/seo-2026-exp-161.webp",
+      "sizeBytes": 10106,
+      "prompt": "Visualización de mapa de calor cálido sobre diseño de ficha de producto"
+    },
+    {
+      "id": "seo-2026-exp-162",
+      "slug": "mejores-plataformas-programas-afiliados-shopify",
+      "imageUrl": "/posts-images/seo-2026-exp-162.webp",
+      "sizeBytes": 23486,
+      "prompt": "Panel limpio mostrando enlaces de referido y comisiones aprobadas"
+    },
+    {
+      "id": "seo-2026-exp-163",
+      "slug": "mejores-herramientas-popups-captura-leads-sin-molestar",
+      "imageUrl": "/posts-images/seo-2026-exp-163.webp",
+      "sizeBytes": 17664,
+      "prompt": "Ventana emergente minimalista en pantalla ofreciendo 10% en primer pedido"
+    },
+    {
+      "id": "seo-2026-exp-164",
+      "slug": "mejores-herramientas-pruebas-resenas-sociales-tienda",
+      "imageUrl": "/posts-images/seo-2026-exp-164.webp",
+      "sizeBytes": 31382,
+      "prompt": "Tarjetas de testimonios reales con fotos de clientes en pantalla"
+    },
+    {
+      "id": "seo-2026-exp-165",
+      "slug": "mejores-herramientas-automatizacion-zapier-make-pymes",
+      "imageUrl": "/posts-images/seo-2026-exp-165.webp",
+      "sizeBytes": 15420,
+      "prompt": "Diagrama limpio de nodos conectados automatizando flujo de pedidos"
+    },
+    {
+      "id": "seo-2026-exp-166",
+      "slug": "youtube-para-emprendedores-construir-autoridad-largo-plazo",
+      "imageUrl": "/posts-images/seo-2026-exp-166.webp",
+      "sizeBytes": 22382,
+      "prompt": "Estudio casero con cámara sobre trípode, luz suave y micrófono de mesa"
+    },
+    {
+      "id": "seo-2026-exp-167",
+      "slug": "youtube-shorts-como-embudo-hacia-videos-largos",
+      "imageUrl": "/posts-images/seo-2026-exp-167.webp",
+      "sizeBytes": 25850,
+      "prompt": "Smartphone vertical junto a monitor mostrando video horizontal en edición"
+    },
+    {
+      "id": "seo-2026-exp-168",
+      "slug": "como-lanzar-podcast-empresarial-grabacion-casera",
+      "imageUrl": "/posts-images/seo-2026-exp-168.webp",
+      "sizeBytes": 27372,
+      "prompt": "Dos micrófonos dinámicos negros sobre mesa de madera con auriculares"
+    },
+    {
+      "id": "seo-2026-exp-169",
+      "slug": "inteligencia-artificial-escribir-guiones-contenido-sin-sonar-robot",
+      "imageUrl": "/posts-images/seo-2026-exp-169.webp",
+      "sizeBytes": 20926,
+      "prompt": "Creadora revisando guion en tablet con notas manuscritas al margen"
+    },
+    {
+      "id": "seo-2026-exp-170",
+      "slug": "como-crear-newsletter-semanal-fidelizar-audiencia",
+      "imageUrl": "/posts-images/seo-2026-exp-170.webp",
+      "sizeBytes": 28602,
+      "prompt": "Taza de café junto a teclado inalámbrico redactando carta semanal"
+    },
+    {
+      "id": "seo-2026-exp-171",
+      "slug": "reutilizar-un-video-largo-en-10-piezas-contenido",
+      "imageUrl": "/posts-images/seo-2026-exp-171.webp",
+      "sizeBytes": 23812,
+      "prompt": "Línea de tiempo de edición de video limpia en pantalla de portátil"
+    },
+    {
+      "id": "seo-2026-exp-172",
+      "slug": "iluminacion-tres-puntos-grabacion-rutinas-skincare",
+      "imageUrl": "/posts-images/seo-2026-exp-172.webp",
+      "sizeBytes": 15810,
+      "prompt": "Set de grabación con softbox difusor iluminando rostro de frente-lateral"
+    },
+    {
+      "id": "seo-2026-exp-173",
+      "slug": "audio-profesional-para-videos-reducir-eco-en-casa",
+      "imageUrl": "/posts-images/seo-2026-exp-173.webp",
+      "sizeBytes": 17154,
+      "prompt": "Creadora colocando discreto micrófono inalámbrico en cuello de camisa"
+    },
+    {
+      "id": "seo-2026-exp-174",
+      "slug": "guion-unboxing-y-tutorial-retener-audiencia",
+      "imageUrl": "/posts-images/seo-2026-exp-174.webp",
+      "sizeBytes": 18918,
+      "prompt": "Toma cenital desde arriba mostrando manos abriendo caja estética de producto"
+    },
+    {
+      "id": "seo-2026-exp-175",
+      "slug": "como-grabar-b-roll-estetico-productos-smartphone",
+      "imageUrl": "/posts-images/seo-2026-exp-175.webp",
+      "sizeBytes": 20730,
+      "prompt": "Smartphone montado en estabilizador grabando frasco con gotas de agua"
+    },
+    {
+      "id": "seo-2026-exp-176",
+      "slug": "edicion-rapida-con-ia-subtitulos-cortes-silencios",
+      "imageUrl": "/posts-images/seo-2026-exp-176.webp",
+      "sizeBytes": 21804,
+      "prompt": "Pantalla mostrando pistas de audio limpias y subtítulos sincronizados"
+    },
+    {
+      "id": "seo-2026-exp-177",
+      "slug": "como-perder-miedo-a-la-camara-hablar-natural",
+      "imageUrl": "/posts-images/seo-2026-exp-177.webp",
+      "sizeBytes": 13802,
+      "prompt": "Creadora sonriendo relajada mirando directo al lente de cámara en estudio"
+    },
+    {
+      "id": "seo-2026-exp-178",
+      "slug": "calendario-editorial-mensual-sin-bloqueo-creativo",
+      "imageUrl": "/posts-images/seo-2026-exp-178.webp",
+      "sizeBytes": 17114,
+      "prompt": "Cuaderno abierto con cuatro columnas codificadas por color y café"
+    },
+    {
+      "id": "seo-2026-exp-179",
+      "slug": "derechos-musica-libre-copyright-videos-marcas",
+      "imageUrl": "/posts-images/seo-2026-exp-179.webp",
+      "sizeBytes": 24050,
+      "prompt": "Auriculares de estudio descansando sobre laptop con biblioteca musical"
+    },
+    {
+      "id": "seo-2026-exp-180",
+      "slug": "mejores-microfonos-inalambricos-para-creadores-smartphone",
+      "imageUrl": "/posts-images/seo-2026-exp-180.webp",
+      "sizeBytes": 10290,
+      "prompt": "Estuche de carga abierto con dos transmisores inalámbricos negros compactos"
+    },
+    {
+      "id": "seo-2026-exp-181",
+      "slug": "mejores-luces-led-bicolor-softbox-estudio-casa",
+      "imageUrl": "/posts-images/seo-2026-exp-181.webp",
+      "sizeBytes": 14750,
+      "prompt": "Trípode con foco LED y difusor octogonal en esquina de estudio luminoso"
+    },
+    {
+      "id": "seo-2026-exp-182",
+      "slug": "mejores-tripodes-cenitales-overhead-grabar-unboxing",
+      "imageUrl": "/posts-images/seo-2026-exp-182.webp",
+      "sizeBytes": 15938,
+      "prompt": "Brazo metálico articulado sujetando teléfono apuntando hacia mesa ordenada"
+    },
+    {
+      "id": "seo-2026-exp-183",
+      "slug": "mejores-teleprompters-portatiles-smartphone-camara",
+      "imageUrl": "/posts-images/seo-2026-exp-183.webp",
+      "sizeBytes": 21304,
+      "prompt": "Teleprompter compacto acoplado a lente reflejando texto blanco legible"
+    },
+    {
+      "id": "seo-2026-exp-184",
+      "slug": "mejores-estabilizadores-gimbal-smartphone-b-roll",
+      "imageUrl": "/posts-images/seo-2026-exp-184.webp",
+      "sizeBytes": 14984,
+      "prompt": "Gimbal gris compacto sosteniendo teléfono en toma en movimiento"
+    },
+    {
+      "id": "seo-2026-exp-185",
+      "slug": "mejores-editores-video-capcut-pro-vs-davinci-resolve",
+      "imageUrl": "/posts-images/seo-2026-exp-185.webp",
+      "sizeBytes": 29064,
+      "prompt": "Portátil mostrando interfaz moderna de edición de video con corrección de color"
+    },
+    {
+      "id": "seo-2026-exp-186",
+      "slug": "pinterest-para-marcas-de-belleza-trafico-evergreen",
+      "imageUrl": "/posts-images/seo-2026-exp-186.webp",
+      "sizeBytes": 40662,
+      "prompt": "Moodboard visual inspirador con pines de rutinas faciales en pantalla de tablet"
+    },
+    {
+      "id": "seo-2026-exp-187",
+      "slug": "linkedin-para-fundadoras-emprendedoras-construir-marca",
+      "imageUrl": "/posts-images/seo-2026-exp-187.webp",
+      "sizeBytes": 18856,
+      "prompt": "Mujer emprendedora redactando publicación profesional en portátil con blazer neutro"
+    },
+    {
+      "id": "seo-2026-exp-188",
+      "slug": "live-shopping-transmisiones-en-vivo-vender-productos",
+      "imageUrl": "/posts-images/seo-2026-exp-188.webp",
+      "sizeBytes": 18868,
+      "prompt": "Creadora mostrando producto frente a aro de luz con chat de comentarios activo"
+    },
+    {
+      "id": "seo-2026-exp-189",
+      "slug": "canales-difusion-instagram-whatsapp-channels-marcas",
+      "imageUrl": "/posts-images/seo-2026-exp-189.webp",
+      "sizeBytes": 21694,
+      "prompt": "Teléfono móvil mostrando canal de novedades con reacciones de seguidores"
+    },
+    {
+      "id": "seo-2026-exp-190",
+      "slug": "gestion-crisis-comentarios-negativos-redes-marcas",
+      "imageUrl": "/posts-images/seo-2026-exp-190.webp",
+      "sizeBytes": 20592,
+      "prompt": "Persona escribiendo respuesta serena en teléfono sobre escritorio ordenado"
+    },
+    {
+      "id": "seo-2026-exp-191",
+      "slug": "calendario-comercial-redes-dia-madre-san-valentin",
+      "imageUrl": "/posts-images/seo-2026-exp-191.webp",
+      "sizeBytes": 24596,
+      "prompt": "Cajas de regalo con lazos y flores secas sobre calendario abierto"
+    },
+    {
+      "id": "seo-2026-exp-192",
+      "slug": "tiktok-shop-social-commerce-preparar-catalogo",
+      "imageUrl": "/posts-images/seo-2026-exp-192.webp",
+      "sizeBytes": 15016,
+      "prompt": "Smartphone mostrando etiqueta de producto integrada dentro de video vertical"
+    },
+    {
+      "id": "seo-2026-exp-193",
+      "slug": "carruseles-educativos-instagram-guardados-compartidos",
+      "imageUrl": "/posts-images/seo-2026-exp-193.webp",
+      "sizeBytes": 15530,
+      "prompt": "Plantilla de cinco diapositivas minimalistas en colores crema y vino"
+    },
+    {
+      "id": "seo-2026-exp-194",
+      "slug": "stories-instagram-secuencias-venta-sin-saturar",
+      "imageUrl": "/posts-images/seo-2026-exp-194.webp",
+      "sizeBytes": 22280,
+      "prompt": "Creadora grabando historia espontánea con café en mano y buena luz"
+    },
+    {
+      "id": "seo-2026-exp-195",
+      "slug": "optimizar-biografia-redes-sociales-enlaces-conversion",
+      "imageUrl": "/posts-images/seo-2026-exp-195.webp",
+      "sizeBytes": 13576,
+      "prompt": "Perfil limpio en pantalla de teléfono destacando propuesta clara y enlace"
+    },
+    {
+      "id": "seo-2026-exp-196",
+      "slug": "analizar-metricas-redes-sociales-mas-alla-de-likes",
+      "imageUrl": "/posts-images/seo-2026-exp-196.webp",
+      "sizeBytes": 22292,
+      "prompt": "Gráfico de retención y clics en pantalla de tablet sobre escritorio"
+    },
+    {
+      "id": "seo-2026-exp-197",
+      "slug": "colaboraciones-marcas-afines-sorteos-sin-seguidores-fantasma",
+      "imageUrl": "/posts-images/seo-2026-exp-197.webp",
+      "sizeBytes": 6996,
+      "prompt": "Dos cajas de marcas complementarias juntas sobre mesa luminosa"
+    },
+    {
+      "id": "seo-2026-exp-198",
+      "slug": "accesibilidad-en-redes-subtitulos-contraste-texto-alt",
+      "imageUrl": "/posts-images/seo-2026-exp-198.webp",
+      "sizeBytes": 12768,
+      "prompt": "Diseño gráfico limpio con tipografía grande legible sobre fondo crema"
+    },
+    {
+      "id": "seo-2026-exp-199",
+      "slug": "mejores-herramientas-programar-redes-sociales-metricool-later",
+      "imageUrl": "/posts-images/seo-2026-exp-199.webp",
+      "sizeBytes": 28740,
+      "prompt": "Calendario visual semanal en pantalla con publicaciones programadas"
+    },
+    {
+      "id": "seo-2026-exp-200",
+      "slug": "mejores-herramientas-enlace-en-bio-stan-store-beacons",
+      "imageUrl": "/posts-images/seo-2026-exp-200.webp",
+      "sizeBytes": 13588,
+      "prompt": "Smartphone mostrando menú elegante de botones de enlace en tonos neutros"
+    }
+  ]
+}
