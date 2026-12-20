@@ -37,6 +37,10 @@ export const content = {
       "faja facial Belle 364",
       "cinta facial adhesiva Belle 364",
       "emprendimiento y contenido digital",
+      "diseño de páginas web Perú",
+      "desarrollo e-commerce con IA",
+      "tiendas online de alta conversión",
+      "experta en páginas web Samantha Saurino",
     ],
     ogImage: "/hero-samantha.png",
   },
@@ -48,6 +52,7 @@ export const content = {
     { label: "Inicio", href: "/" },
     { label: "Sobre Samantha", href: "/#sobre-samantha" },
     { label: "Belle 364", href: "/#belle-364" },
+    { label: "Diseño Web", href: "/#portafolio-web" },
     { label: "Creadora de Contenido", href: "/#creadora" },
     { label: "Artículos", href: "/blog/" },
     { label: "Contacto", href: "/#contacto" },
@@ -75,6 +80,7 @@ export const content = {
     highlights: [
       "Fundadora de Belle 364",
       "Cuidado Femenino y Masculino",
+      "Experta en Diseño Web & E-commerce con IA",
       "+760 Artículos y Guías Digitales",
     ],
   },
@@ -194,6 +200,182 @@ export const content = {
         url: "https://belle364.com/products/cinta-facial-adhesiva",
       },
     ],
+  },
+
+  // ──────────────────────────────────────────────
+  // PORTAFOLIO & SERVICIO DE DISEÑO WEB Y E-COMMERCE CON IA
+  // ──────────────────────────────────────────────
+  webPortfolioSection: {
+    eyebrow: "Servicio Profesional · Diseño Web & E-commerce con IA",
+    title: "Diseño páginas web y tiendas online programadas para vender",
+    subtitle:
+      "Como emprendedora y experta en desarrollo web, diseño y construyo páginas web corporativas y tiendas online a medida para marcas que buscan destacar. Combinamos diseño editorial de alto impacto, asistentes de ventas con Inteligencia Artificial, sistemas de Upsell y Cross-Sell y velocidad extrema para convertir visitas en clientes.",
+    servicePills: [
+      "Diseño UX/UI a Medida",
+      "IA Chat de Ventas Integrado",
+      "Sistemas Upsell & Cross-Sell",
+      "Velocidad Next.js & SEO Técnico",
+    ],
+    demo: {
+      name: "BAHAMONDE · Atelier Perú",
+      badge: "Demo Real Interactivo · E-commerce de Moda",
+      url: "https://samanthasaurino.com/bahamonde/",
+      catalogUrl: "https://samanthasaurino.com/bahamonde/catalogo/",
+      image: "/images/portfolio/bahamonde-demo.webp",
+      imageAlt:
+        "Demo interactivo de tienda online BAHAMONDE diseñado por Samantha Saurino con pasarela viva y Stylist IA",
+      description:
+        "Rediseño integral e ingeniería de conversión para un atelier peruano de moda femenina minimalista: transforma un catálogo estático tradicional en una experiencia de compra inmediata con pasarela en movimiento, asistente Stylist IA conectado al carrito y motor gamificado de ticket promedio.",
+      metrics: [
+        {
+          value: "Stylist IA",
+          label: "Chat de ventas con compra en 1 clic",
+        },
+        {
+          value: "Upsell + Gift",
+          label: "Meta dinámica S/ 299 en tiempo real",
+        },
+        {
+          value: "-10% Bundle",
+          label: "Shop the Look 3D con pines interactivos",
+        },
+        {
+          value: "Next.js + IA",
+          label: "Carga ultrarrápida y pagos locales Perú",
+        },
+      ],
+    },
+    capabilities: [
+      {
+        id: "ia-chat",
+        category: "conversion" as const,
+        categoryLabel: "IA & Conversión",
+        badge: "Inteligencia Artificial",
+        title: 'IA Chat de Ventas ("Stylist IA" con Compra en el Chat)',
+        description:
+          "Asistente conversacional entrenado con el catálogo real de la marca, disponible 24/7 para asesorar y cerrar ventas sin fricción.",
+        bullets: [
+          "Conectado en vivo vía Supabase Edge Functions con respuestas contextuales e indicador de escritura.",
+          "Asesora tallas exactas en centímetros según medidas del cliente, arma outfits por ocasión (noche, playa, resort) y responde tiempos de envío.",
+          "Renderiza tarjetas de producto interactivas dentro del chat con foto, precio, stock y botón + BOLSA que agrega directo al carrito y deriva a WhatsApp humano en 1 clic.",
+        ],
+        tags: [
+          "Supabase Edge Functions",
+          "In-Chat Add to Cart",
+          "Asesor de Tallas IA",
+          "Handoff a WhatsApp",
+        ],
+      },
+      {
+        id: "upsell",
+        category: "conversion" as const,
+        categoryLabel: "IA & Conversión",
+        badge: "Ticket Promedio (AOV)",
+        title: "Motor de Upsell Gamificado y Bundles (-10% OFF)",
+        description:
+          "Arquitectura pensada psicológicamente para motivar a cada compradora a sumar más prendas en el mismo pedido.",
+        bullets: [
+          "Barra de progreso dinámica (Meta S/ 299) visible en el carrito lateral, fichas de producto y pie del chat IA indicando exactamente cuántos soles faltan.",
+          "Desbloqueo automático de beneficios: al alcanzar S/ 299 activa Envío Gratis e inyecta el Gift Sorpresa Atelier (GRATIS) en bolsa y checkout.",
+          "Bundle Upsell (-10% OFF): compra de look completo en 1 clic con descuento automático desde el módulo Shop the Look 3D.",
+        ],
+        tags: [
+          "Barra AOV Dinámica",
+          "Auto-Free Gift",
+          "Bundle Upsell -10%",
+          "Psicología de Conversión",
+        ],
+      },
+      {
+        id: "cross-sell",
+        category: "conversion" as const,
+        categoryLabel: "IA & Conversión",
+        badge: "Venta Cruzada",
+        title: "Cross-Sell Inteligente (Venta Cruzada Contextual)",
+        description:
+          "Sugerencias dinámicas de productos complementarios en los momentos exactos de mayor intención de compra.",
+        bullets: [
+          "Cross-sell reactivo en el Carrito Lateral (Tu Bolsa) sugiriendo prendas de ticket estratégico con botón + Añadir en 1 clic.",
+          "Mutación automática de mensajes: cambia de «Completa para activar tu Gift Sorpresa» a «También combina perfecto» al superar la meta de S/ 299.",
+          "Cross-sell en cada Ficha de Producto (PDP) mediante el módulo «Completa el look y activa Envío Gratis» con combinaciones curadas.",
+        ],
+        tags: [
+          "Cross-Sell en Carrito",
+          "1-Click Quick Add",
+          "Recomendación Contextual",
+          "Look Matching",
+        ],
+      },
+      {
+        id: "ux-3d",
+        category: "ux" as const,
+        categoryLabel: "UX & Checkout",
+        badge: "Experiencia Editorial",
+        title: "Pasarela Viva, Shop the Look 3D & Restock VIP",
+        description:
+          "Interacciones editoriales de lujo que retienen la atención y capturan demanda incluso en productos agotados.",
+        bullets: [
+          "Hero con Pasarela Interactiva: modelos en movimiento continuo que se pausan al cursor para elegir talla (S / M / L) y comprar al instante (carrusel táctil en móvil).",
+          "Shop the Look 3D con pines numerados sobre cada prenda del outfit para inspeccionar y comprar cada pieza.",
+          "Buscador predictivo en vivo, lista de Favoritos (Wishlist) y alertas VIP de Restock por WhatsApp o Email para cero ventas perdidas.",
+        ],
+        tags: [
+          "Pasarela Interactiva",
+          "Shop the Look 3D",
+          "Buscador en Vivo",
+          "Waitlist Restock VIP",
+        ],
+      },
+      {
+        id: "checkout-local",
+        category: "ux" as const,
+        categoryLabel: "UX & Checkout",
+        badge: "Pagos & Confianza Perú",
+        title: "Checkout Localizado, WhatsApp Commerce & Legalidad",
+        description:
+          "Flujo de pago y confianza diseñado específicamente para maximizar el cierre en el mercado peruano e internacional.",
+        bullets: [
+          "Checkout en 1 página (3 pasos) con tarifas automáticas para Lima Express (1–2 días) y Provincias (Olva / Shalom) más cupones promocionales (BEBE10).",
+          "Pagos adaptados: flujo preparado para Yape / Plin (QR), tarjetas (Visa, Mastercard, Amex) y cierre asistido por WhatsApp con pedido prellenado.",
+          "Reseñas verificadas filtrables (4.98★), galería UGC comprable y centro legal completo con Libro de Reclamaciones virtual (INDECOPI).",
+        ],
+        tags: [
+          "Yape & Plin",
+          "WhatsApp Checkout",
+          "Lima & Provincias",
+          "Libro de Reclamaciones",
+        ],
+      },
+      {
+        id: "arquitectura-seo",
+        category: "tech" as const,
+        categoryLabel: "Stack & SEO",
+        badge: "Ingeniería Web",
+        title: "Arquitectura Técnica, Velocidad & SEO E-commerce",
+        description:
+          "Base tecnológica profesional lista para escalar tráfico, posicionar en Google y ofrecer una carga casi instantánea.",
+        bullets: [
+          "Desarrollado con Next.js (App Router), React, Tailwind CSS y funciones serverless en Supabase de baja latencia.",
+          "SEO Técnico sin canibalización: consolidación en 23 URLs canónicas limpias eliminando duplicidades comunes de constructores tradicionales.",
+          "Core Web Vitals y enfoque Mobile-First: imágenes WebP de alta compresión, precarga de activos críticos y tipografías WOFF2 optimizadas.",
+        ],
+        tags: [
+          "Next.js App Router",
+          "Tailwind CSS",
+          "SEO Canónico",
+          "Core Web Vitals",
+        ],
+      },
+    ],
+    cta: {
+      title: "¿Quieres una página web o tienda online así para tu negocio?",
+      description:
+        "Desarrollo tu web o e-commerce a medida con diseño estratégico, asistente de ventas con IA, sistemas de Upsell y Cross-Sell y pasarela de pagos lista para convertir visitas en clientes.",
+      quoteMailto:
+        "mailto:info@belle364.com?subject=Cotizaci%C3%B3n%20de%20P%C3%A1gina%20Web%20%2F%20E-commerce%20con%20Samantha%20Saurino",
+      quoteLabel: "Cotizar mi Página Web",
+      demoLabel: "Explorar Demo BAHAMONDE en Vivo",
+    },
   },
 
   // ──────────────────────────────────────────────

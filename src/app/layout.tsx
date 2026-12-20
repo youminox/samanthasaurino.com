@@ -108,7 +108,7 @@ export default function RootLayout({
                   "@id": "https://samanthasaurino.com/#samantha",
                   name: "Samantha Saurino",
                   jobTitle:
-                    "Emprendedora, Fundadora de Belle 364 y Creadora de Contenido",
+                    "Emprendedora, Fundadora de Belle 364, Experta en Diseño Web & E-commerce y Creadora de Contenido",
                   description: content.seo.description,
                   url: "https://samanthasaurino.com",
                   image: "https://samanthasaurino.com/hero-samantha.png",
@@ -120,6 +120,21 @@ export default function RootLayout({
                   founderOf: {
                     "@id": "https://belle364.com/#organization",
                   },
+                },
+                {
+                  "@type": "Service",
+                  "@id": "https://samanthasaurino.com/#servicio-diseno-web",
+                  name: "Diseño y Desarrollo de Páginas Web y E-commerce con IA",
+                  description:
+                    "Diseño y desarrollo de páginas web profesionales y tiendas online de alta conversión con IA Chat de ventas, sistemas de Upsell y Cross-Sell, Lookbook 3D y pagos locales.",
+                  provider: {
+                    "@id": "https://samanthasaurino.com/#samantha",
+                  },
+                  areaServed: {
+                    "@type": "Country",
+                    name: "Perú",
+                  },
+                  url: "https://samanthasaurino.com/#portafolio-web",
                 },
                 {
                   "@type": "Organization",

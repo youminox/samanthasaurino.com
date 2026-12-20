@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import WebPortfolioSection from "@/components/WebPortfolioSection";
 import { content } from "@/content/content";
 import { BLOG_INDEX, BLOG_CATEGORIES } from "@/content/blog-posts";
 
@@ -466,7 +467,13 @@ export default function HomePage() {
         </section>
 
         {/* ══════════════════════════════════════════════════════════════════
-            5. FACETA COMO CREADORA DE CONTENIDO DIGITAL
+            5. PORTAFOLIO & SERVICIO DE DISEÑO WEB Y E-COMMERCE CON IA
+            Caso Demo Interactivo: BAHAMONDE Atelier
+           ══════════════════════════════════════════════════════════════════ */}
+        <WebPortfolioSection />
+
+        {/* ══════════════════════════════════════════════════════════════════
+            6. FACETA COMO CREADORA DE CONTENIDO DIGITAL
            ══════════════════════════════════════════════════════════════════ */}
         <section
           id="creadora"
@@ -525,7 +532,7 @@ export default function HomePage() {
         </section>
 
         {/* ══════════════════════════════════════════════════════════════════
-            6. ÚLTIMOS ARTÍCULOS DEL BLOG (MISMO DISEÑO DE TARJETAS DE DINAMICA.PE)
+            7. ÚLTIMOS ARTÍCULOS DEL BLOG (MISMO DISEÑO DE TARJETAS DE DINAMICA.PE)
            ══════════════════════════════════════════════════════════════════ */}
         <section className="bg-white py-20 lg:py-24">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -627,7 +634,7 @@ export default function HomePage() {
         </section>
 
         {/* ══════════════════════════════════════════════════════════════════
-            7. SECCIÓN DE CONTACTO
+            8. SECCIÓN DE CONTACTO
            ══════════════════════════════════════════════════════════════════ */}
         <section
           id="contacto"
@@ -641,20 +648,40 @@ export default function HomePage() {
                     Conecta Conmigo
                   </span>
                   <h2 className="text-3xl font-extrabold text-navy sm:text-4xl">
-                    ¿Quieres conocer más sobre Belle 364 o conversar sobre un
-                    proyecto?
+                    ¿Quieres cotizar tu página web, conocer Belle 364 o
+                    conversar sobre un proyecto?
                   </h2>
                   <p className="text-base leading-relaxed text-brand-gray">
-                    Tanto si buscas adquirir nuestros productos de{" "}
+                    Tanto si buscas{" "}
+                    <strong className="text-navy">
+                      crear tu página web o tienda online con IA, Upsell y
+                      Cross-Sell
+                    </strong>
+                    , adquirir nuestros productos de{" "}
                     <strong className="text-belle-olive">
                       cuidado femenino y masculino en Belle 364
                     </strong>{" "}
-                    como si deseas contactarme por colaboraciones, prensa o
-                    emprendimiento, estaré encantada de leerte.
+                    o proponer colaboraciones y prensa, estaré encantada de
+                    leerte.
                   </p>
                 </div>
 
                 <div className="lg:col-span-5 space-y-4">
+                  <a
+                    href={content.webPortfolioSection.cta.quoteMailto}
+                    className="flex items-center justify-between rounded-2xl bg-gradient-to-r from-primary to-primary-dark p-5 text-white shadow-md transition hover:brightness-105"
+                  >
+                    <div>
+                      <span className="block text-[11px] font-bold uppercase tracking-wider text-white/85">
+                        Servicio de Diseño Web & E-commerce
+                      </span>
+                      <span className="text-lg font-bold">
+                        Cotizar Página Web / E-commerce
+                      </span>
+                    </div>
+                    <span className="text-xl">→</span>
+                  </a>
+
                   <a
                     href="https://belle364.com/"
                     target="_blank"
@@ -678,7 +705,7 @@ export default function HomePage() {
                   >
                     <div>
                       <span className="block text-[11px] font-bold uppercase tracking-wider text-belle-bronze">
-                        Correo Corporativo Belle 364
+                        Correo Corporativo & Proyectos
                       </span>
                       <span className="text-base font-bold">
                         info@belle364.com

@@ -42,14 +42,14 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <nav
-            className="hidden items-center gap-7 lg:flex"
+            className="hidden items-center gap-3.5 xl:gap-6 lg:flex"
             aria-label="Navegación principal"
           >
             {content.nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="relative text-sm font-semibold text-brand-black transition-colors hover:text-primary after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-primary after:transition-all hover:after:w-full"
+                className="relative whitespace-nowrap text-[13px] xl:text-sm font-semibold text-brand-black transition-colors hover:text-primary after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-primary after:transition-all hover:after:w-full"
               >
                 {item.label}
               </Link>
@@ -59,7 +59,7 @@ export default function Header() {
               href="https://belle364.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-dark px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-primary/25 transition-all hover:shadow-lg hover:shadow-primary/35 hover:-translate-y-0.5"
+              className="inline-flex whitespace-nowrap items-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-dark px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-primary/25 transition-all hover:shadow-lg hover:shadow-primary/35 hover:-translate-y-0.5"
             >
               <span className="h-2 w-2 rounded-full bg-belle-cream animate-pulse" />
               Tienda Belle 364
@@ -102,7 +102,7 @@ export default function Header() {
       <div
         className={`overflow-hidden transition-all duration-300 lg:hidden ${
           isMobileOpen
-            ? "max-h-96 border-t border-border-light bg-white shadow-lg"
+            ? "max-h-[32rem] border-t border-border-light bg-white shadow-lg"
             : "max-h-0"
         }`}
       >
