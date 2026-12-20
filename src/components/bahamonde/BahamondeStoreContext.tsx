@@ -26,6 +26,8 @@ interface BahamondeStoreContextValue {
   isCartOpen: boolean;
   isSearchOpen: boolean;
   isSizeGuideOpen: boolean;
+  isChatOpen: boolean;
+  chatPrefill: string | null;
   waitlistProductSlug: string | null;
   toast: ToastMessage | null;
   subtotal: number;
@@ -40,6 +42,9 @@ interface BahamondeStoreContextValue {
   closeSearch: () => void;
   openSizeGuide: () => void;
   closeSizeGuide: () => void;
+  openChat: (prefill?: string) => void;
+  closeChat: () => void;
+  clearChatPrefill: () => void;
   openWaitlist: (slug: string) => void;
   closeWaitlist: () => void;
   addToCart: (item: Omit<CartItem, "id" | "quantity">, openDrawer?: boolean) => void;
@@ -65,6 +70,8 @@ export function BahamondeStoreProvider({ children }: { children: React.ReactNode
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [isSizeGuideOpen, setIsSizeGuideOpen] = useState(false);
+  const [isChatOpen, setIsChatOpen] = useState(false);
+  const [chatPrefill, setChatPrefill] = useState<string | null>(null);
   const [waitlistProductSlug, setWaitlistProductSlug] = useState<string | null>(null);
   const [toast, setToast] = useState<ToastMessage | null>(null);
 
@@ -241,6 +248,8 @@ export function BahamondeStoreProvider({ children }: { children: React.ReactNode
     isCartOpen,
     isSearchOpen,
     isSizeGuideOpen,
+    isChatOpen,
+    chatPrefill,
     waitlistProductSlug,
     toast,
     subtotal,
@@ -255,6 +264,12 @@ export function BahamondeStoreProvider({ children }: { children: React.ReactNode
     closeSearch: () => setIsSearchOpen(false),
     openSizeGuide: () => setIsSizeGuideOpen(true),
     closeSizeGuide: () => setIsSizeGuideOpen(false),
+    openChat: (prefill?: string) => {
+      if (prefill) setChatPrefill(prefill);
+      setIsChatOpen(true);
+    },
+    closeChat: () => setIsChatOpen(false),
+    clearChatPrefill: () => setChatPrefill(null),
     openWaitlist: (slug) => setWaitlistProductSlug(slug),
     closeWaitlist: () => setWaitlistProductSlug(null),
     addToCart,

@@ -6,8 +6,9 @@ const LEGAL_NAV = [
   { label: "Aviso y Política Legal", href: "/bahamonde/politica-legal/" },
   { label: "Política de Privacidad", href: "/bahamonde/politica-de-privacidad/" },
   { label: "Términos y Condiciones", href: "/bahamonde/terminos-y-condiciones/" },
+  { label: "Política de Envíos", href: "/bahamonde/politica-de-envios/" },
   {
-    label: "Envíos y Devoluciones",
+    label: "Cambios y Devoluciones",
     href: "/bahamonde/politica-de-envios-y-devoluciones/",
   },
   { label: "Política de Cookies", href: "/bahamonde/politica-de-cookies/" },

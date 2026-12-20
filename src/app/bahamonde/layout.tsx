@@ -7,6 +7,7 @@ import { BahamondeFooter } from "@/components/bahamonde/BahamondeFooter";
 import { BahamondeCartDrawer } from "@/components/bahamonde/BahamondeCartDrawer";
 import { BahamondeModals } from "@/components/bahamonde/BahamondeModals";
 import { BahamondeDemoBadge } from "@/components/bahamonde/BahamondeDemoBadge";
+import { BahamondeAiChat } from "@/components/bahamonde/BahamondeAiChat";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -62,6 +63,7 @@ export default function BahamondeLayout({
         <BahamondeCartDrawer />
         <BahamondeModals />
         <BahamondeDemoBadge />
+        <BahamondeAiChat />
       </BahamondeStoreProvider>
     </div>
   );

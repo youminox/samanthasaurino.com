@@ -403,7 +403,13 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
                   <div>
                     <p className="font-semibold text-[#141414]">Envíos a todo Perú</p>
                     <p className="text-[#5C5350]">
-                      Lima 1–2 días (S/ 10) · Provincias 2–7 días (S/ 19)
+                      Express 3h · Same Day · Next Day · Olva/Shalom ·{" "}
+                      <Link
+                        href="/bahamonde/politica-de-envios/"
+                        className="text-[#5A0E0E] underline underline-offset-2 font-semibold"
+                      >
+                        Ver tiempos
+                      </Link>
                     </p>
                   </div>
                 </div>
@@ -582,7 +588,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 24 }}
-            className="fixed bottom-4 right-4 z-40 max-w-md rounded-2xl bg-[#141414]/95 text-[#F8F7F3] p-3 pr-3.5 shadow-[0_16px_40px_rgba(20,20,20,0.35)] border border-white/15 backdrop-blur-md flex items-center gap-3"
+            className="fixed bottom-22 right-4 sm:bottom-24 sm:right-6 z-40 max-w-md rounded-2xl bg-[#141414]/95 text-[#F8F7F3] p-3 pr-3.5 shadow-[0_16px_40px_rgba(20,20,20,0.35)] border border-white/15 backdrop-blur-md flex items-center gap-3"
           >
             <div className="relative w-11 h-12 rounded-xl overflow-hidden shrink-0">
               <Image

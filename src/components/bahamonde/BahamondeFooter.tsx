@@ -210,8 +210,13 @@ export function BahamondeFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/bahamonde/politica-de-envios/" className="hover:text-white transition-colors">
+                  Política de Envíos (5 Modalidades)
+                </Link>
+              </li>
+              <li>
                 <Link href="/bahamonde/politica-de-envios-y-devoluciones/" className="hover:text-white transition-colors">
-                  Envíos, Cambios y Devoluciones
+                  Cambios y Devoluciones (14 días)
                 </Link>
               </li>
               <li>

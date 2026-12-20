@@ -21,14 +21,14 @@ export function BahamondeDemoBadge() {
 
   return (
     <>
-      <div className="fixed bottom-4 left-4 z-40 flex items-center gap-1.5 rounded-full bg-[#141414]/92 text-[#F8F7F3] pl-3.5 pr-2 py-2 shadow-[0_12px_32px_rgba(20,20,20,0.28)] border border-white/15 backdrop-blur-md">
+      <div className="fixed bottom-4 left-3 sm:left-4 z-40 max-w-[calc(100vw-185px)] sm:max-w-none flex items-center gap-1 rounded-full bg-[#141414]/92 text-[#F8F7F3] pl-2.5 sm:pl-3.5 pr-1.5 sm:pr-2 py-2 shadow-[0_12px_32px_rgba(20,20,20,0.28)] border border-white/15 backdrop-blur-md">
         <button
           type="button"
           onClick={() => setOpenPitch(true)}
-          className="flex items-center gap-2 text-left cursor-pointer group"
+          className="flex items-center gap-2 text-left cursor-pointer group min-w-0"
         >
           <span className="w-2 h-2 rounded-full bg-[#E6A4A4] animate-pulse shrink-0" />
-          <span className="text-[11px] font-medium tracking-[0.02em] group-hover:text-[#F3D2D2] transition-colors">
+          <span className="text-[10.5px] sm:text-[11px] font-medium tracking-[0.02em] group-hover:text-[#F3D2D2] transition-colors truncate">
             Propuesta de Rediseño por <strong>Samantha Saurino</strong>
           </span>
         </button>
