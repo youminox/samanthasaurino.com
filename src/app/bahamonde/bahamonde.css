@@ -1,0 +1,103 @@
+/* Scoped design system for samanthasaurino.com/bahamonde */
+.bahamonde-root {
+  --bh-burgundy: #5a0e0e;
+  --bh-burgundy-dark: #3f0808;
+  --bh-ivory: #f8f7f3;
+  --bh-stone: #f0ebe6;
+  --bh-blush: #dfc9ca;
+  --bh-blush-deep: #d3b8ba;
+  --bh-ink: #141414;
+  --bh-muted: #5c5350;
+  --bh-border: rgba(20, 20, 20, 0.11);
+
+  background-color: var(--bh-ivory);
+  color: var(--bh-ink);
+  font-family: var(--font-bahamonde-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+}
+
+.bahamonde-root ::selection {
+  background: #5a0e0e;
+  color: #f8f7f3;
+}
+
+.bahamonde-root h1,
+.bahamonde-root h2,
+.bahamonde-root h3,
+.bahamonde-root .font-bh-serif {
+  font-family: var(--font-bahamonde-serif), Georgia, serif;
+}
+
+.bahamonde-root .font-bh-sans {
+  font-family: var(--font-bahamonde-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.bahamonde-root .tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pulse ring animation for Trylook hotspot pins */
+@keyframes bh-pin-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(2.05);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.05);
+    opacity: 0;
+  }
+}
+
+.bh-pin-pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(20, 20, 20, 0.55);
+  animation: bh-pin-ring 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+/* Floor reflection mask for 3D Outfit Carousel */
+.bh-floor-reflect {
+  transform: scaleY(-1);
+  opacity: 0.15;
+  pointer-events: none;
+  user-select: none;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0) 42%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0) 42%);
+  filter: blur(1.5px);
+}
+
+/* Smooth horizontal marquee */
+@keyframes bh-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.bh-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: bh-marquee 30s linear infinite;
+}
+
+.bh-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.bh-marquee-track-reverse {
+  display: flex;
+  width: max-content;
+  animation: bh-marquee 34s linear infinite reverse;
+}
+
+.bh-marquee-track-reverse:hover {
+  animation-play-state: paused;
+}
