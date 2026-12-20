@@ -8,7 +8,7 @@ export const RUNWAY_HERO_LOOKS: RunwayLook[] = [
     subtitle: "NOCHE MINIMAL · EN STOCK",
     editorialCopy:
       "MINI VESTIDO DE UN HOMBRO CON CUTOUT ESTRATÉGICO EN CINTURA Y LAZO CAÍDO. FORRADO POR COMPLETO EN NUESTRO ATELIER EN PERÚ.",
-    image: "/bahamonde/runway/look-1.png",
+    image: "/bahamonde/runway/look-1.webp",
     primaryProductSlug: "vestido-asimetrico",
     defaultColor: "Negro",
     price: 300,
@@ -23,7 +23,7 @@ export const RUNWAY_HERO_LOOKS: RunwayLook[] = [
     subtitle: "NEW CAPSULE · EDICIÓN 02",
     editorialCopy:
       "CAPA ASIMÉTRICA EN TUL CON LUNARES BLANCO MARFIL SOBRE FALDA SASTRE DE CORTE LIMPIO. PIEZA ÍCONO DE PRODUCCIÓN LIMITADA.",
-    image: "/bahamonde/runway/look-2.png",
+    image: "/bahamonde/runway/look-2.webp",
     primaryProductSlug: "capa-muse",
     defaultColor: "Blanco Marfil",
     price: 350,
@@ -38,7 +38,7 @@ export const RUNWAY_HERO_LOOKS: RunwayLook[] = [
     subtitle: "SILUETA 90S · EN STOCK",
     editorialCopy:
       "HALTER SECOND-SKIN DE DOBLE FORRO SIN NECESIDAD DE SOSTÉN COMBINADO CON FALDA-SHORT DE TIRO BAJO EN POPELINA.",
-    image: "/bahamonde/runway/look-3.png",
+    image: "/bahamonde/runway/look-3.webp",
     primaryProductSlug: "top-90s",
     defaultColor: "Negro",
     price: 165,
@@ -53,7 +53,7 @@ export const RUNWAY_HERO_LOOKS: RunwayLook[] = [
     subtitle: "RESORT LIMA · EN STOCK",
     editorialCopy:
       "ENTERIZO DE UN HOMBRO EN 4-WAY STRETCH TONO AZUL CIELO CON PAREO ENVOLVENTE EN MALLA TRASLÚCIDA. DEL BEACH CLUB AL SUNSET.",
-    image: "/bahamonde/runway/look-4.png",
+    image: "/bahamonde/runway/look-4.webp",
     primaryProductSlug: "body-contour",
     defaultColor: "Azul Cielo",
     price: 209,
@@ -68,7 +68,7 @@ export const RUNWAY_HERO_LOOKS: RunwayLook[] = [
     subtitle: "EDITORIAL AZUL CIELO",
     editorialCopy:
       "ESCOTE HALTER EN V, ESPALDA DESCUBIERTA Y COLA LATERAL DRAPEADA CON RUEDO ONDULADO. CONFECCIÓN ARTESANAL EN PERÚ.",
-    image: "/bahamonde/runway/look-5.png",
+    image: "/bahamonde/runway/look-5.webp",
     primaryProductSlug: "vestido-drapeado",
     defaultColor: "Azul Cielo",
     price: 380,
@@ -83,7 +83,7 @@ export const RUNWAY_HERO_LOOKS: RunwayLook[] = [
     subtitle: "ATELIER NOCTURNO",
     editorialCopy:
       "ESCOTE RECTO CON CAÍDA POSTERIOR EN ESPALDA Y PANTALÓN WIDE-LEG EN LINO TRANSPIRABLE. ELEGANCIA SIN ESFUERZO.",
-    image: "/bahamonde/runway/look-6.png",
+    image: "/bahamonde/runway/look-6.webp",
     primaryProductSlug: "top-halo",
     defaultColor: "Negro",
     price: 180,
@@ -99,7 +99,7 @@ export const OUTFIT_CAROUSEL_LOOKS: OutfitCarouselLook[] = [
     number: "01",
     title: "Silueta 90s",
     occasion: "Dinner & Night Out · Lima",
-    silhouetteImage: "/bahamonde/runway/look-3.png",
+    silhouetteImage: "/bahamonde/runway/look-3.webp",
     discountPercent: 10,
     items: [
       {
@@ -131,7 +131,7 @@ export const OUTFIT_CAROUSEL_LOOKS: OutfitCarouselLook[] = [
     number: "02",
     title: "Noche Minimal",
     occasion: "Cocktail & Rooftop · Barranco",
-    silhouetteImage: "/bahamonde/runway/look-1.png",
+    silhouetteImage: "/bahamonde/runway/look-1.webp",
     discountPercent: 10,
     items: [
       {
@@ -163,7 +163,7 @@ export const OUTFIT_CAROUSEL_LOOKS: OutfitCarouselLook[] = [
     number: "03",
     title: "Resort Lima",
     occasion: "Beach Club · Punta Hermosa & Asia",
-    silhouetteImage: "/bahamonde/runway/look-4.png",
+    silhouetteImage: "/bahamonde/runway/look-4.webp",
     discountPercent: 10,
     items: [
       {
@@ -195,7 +195,7 @@ export const OUTFIT_CAROUSEL_LOOKS: OutfitCarouselLook[] = [
     number: "04",
     title: "Atelier Marfil",
     occasion: "Gallery Opening · San Isidro",
-    silhouetteImage: "/bahamonde/runway/look-2.png",
+    silhouetteImage: "/bahamonde/runway/look-2.webp",
     discountPercent: 10,
     items: [
       {
@@ -227,7 +227,7 @@ export const OUTFIT_CAROUSEL_LOOKS: OutfitCarouselLook[] = [
     number: "05",
     title: "Sunset Azul",
     occasion: "Celebración & Verano",
-    silhouetteImage: "/bahamonde/runway/look-5.png",
+    silhouetteImage: "/bahamonde/runway/look-5.webp",
     discountPercent: 10,
     items: [
       {
@@ -259,7 +259,7 @@ export const OUTFIT_CAROUSEL_LOOKS: OutfitCarouselLook[] = [
     number: "06",
     title: "Cápsula Nocturna",
     occasion: "Atelier Edit · Edición 02",
-    silhouetteImage: "/bahamonde/runway/look-6.png",
+    silhouetteImage: "/bahamonde/runway/look-6.webp",
     discountPercent: 10,
     items: [
       {
