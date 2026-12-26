@@ -134,6 +134,21 @@ export default function RootLayout({
                   },
                 },
                 {
+                  "@type": "Service",
+                  "@id": "https://samanthasaurino.com/#servicio-diseno-web",
+                  name: "Diseño y Desarrollo de Páginas Web y E-commerce con IA",
+                  description:
+                    "Diseño y desarrollo de páginas web profesionales y tiendas online de alta conversión con IA Chat de ventas, sistemas de Upsell y Cross-Sell, Lookbook 3D y pagos locales.",
+                  provider: {
+                    "@id": "https://samanthasaurino.com/#samantha",
+                  },
+                  areaServed: {
+                    "@type": "Country",
+                    name: "Perú",
+                  },
+                  url: "https://samanthasaurino.com/#portafolio-web",
+                },
+                {
                   "@type": "Organization",
                   "@id": "https://belle364.com/#organization",
                   name: "Belle 364",

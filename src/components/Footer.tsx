@@ -126,6 +126,27 @@ export default function Footer() {
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wide text-brand-black">
+                  Diseño Web & Portafolio
+                </p>
+                <div className="mt-1 flex flex-col gap-1">
+                  <Link
+                    href="/#portafolio-web"
+                    className="font-medium text-navy hover:text-primary"
+                  >
+                    Servicio de Diseño Web con IA
+                  </Link>
+                  <a
+                    href="https://samanthasaurino.com/bahamonde/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-primary hover:text-primary-dark"
+                  >
+                    Ver Demo E-commerce (BAHAMONDE) ↗
+                  </a>
+                </div>
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wide text-brand-black">
                   Tienda Oficial Belle 364
                 </p>
                 <a
