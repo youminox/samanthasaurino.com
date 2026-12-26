@@ -24,8 +24,8 @@ export default function Footer() {
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-brand-gray">
               Emprendedora peruana, fundadora de{" "}
-              <strong className="text-navy">Belle 364</strong> (cuidado personal
-              femenino y masculino) y creadora de contenido digital.
+              <strong className="text-navy">Belle 364</strong> y especialista en
+              diseño y branding de marcas.
             </p>
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-belle-olive/20 bg-belle-cream/70 px-3.5 py-1.5 text-xs font-semibold text-belle-olive">
               <span className="h-2 w-2 rounded-full bg-belle-olive" />

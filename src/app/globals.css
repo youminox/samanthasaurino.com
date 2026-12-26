@@ -25,6 +25,7 @@
   --font-sans: var(--font-open-sans), "Helvetica Neue", Helvetica, system-ui, -apple-system, sans-serif;
   --font-display: var(--font-playfair), Georgia, serif;
   --font-belle: var(--font-source-serif), Georgia, serif;
+  --font-kanit: var(--font-kanit), "Kanit", sans-serif;
 }
 
 html {
@@ -38,7 +39,7 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1, h2, .font-serif-display {
@@ -76,6 +77,62 @@ h1, h2, .font-serif-display {
   background: radial-gradient(circle at 85% 20%, rgba(236, 91, 83, 0.10) 0%, transparent 45%),
               radial-gradient(circle at 10% 80%, rgba(0, 45, 91, 0.05) 0%, transparent 40%),
               #fefafa;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   PORTAFOLIO SAMANTHA SAURINO — ESTÉTICA PASTEL ELEGANTE Y SERIA
+   ══════════════════════════════════════════════════════════════════ */
+.sam-portfolio {
+  font-family: var(--font-kanit), "Kanit", sans-serif;
+  background-color: #faf6f8;
+  color: #261b29;
+  overflow-x: clip;
+}
+
+.sam-portfolio h1,
+.sam-portfolio h2,
+.sam-portfolio h3,
+.sam-portfolio h4 {
+  font-family: var(--font-kanit), "Kanit", sans-serif;
+}
+
+/* Degradado pastel elegante sobre fondo claro (#FAF6F8) */
+.sam-hero-heading {
+  background: linear-gradient(180deg, #5e3d57 0%, #b37897 58%, #ddb4c9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Degradado rosa perla pastel sobre fondo oscuro ciruela (#231826) */
+.sam-hero-heading-light {
+  background: linear-gradient(180deg, #b884a2 0%, #f5d6e6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Botón pill glossy en degradado malva-rosa pastel elegante */
+.sam-contact-btn {
+  background: linear-gradient(
+    123deg,
+    #351e34 6%,
+    #98547a 40%,
+    #ce8dae 74%,
+    #e6b6ae 100%
+  );
+  box-shadow:
+    0px 8px 24px rgba(152, 84, 122, 0.28),
+    4px 4px 12px rgba(255, 255, 255, 0.24) inset,
+    -2px -3px 10px rgba(53, 30, 52, 0.28) inset;
+  outline: 2px solid rgba(246, 232, 239, 0.9);
+  outline-offset: -3px;
+}
+
+.sam-contact-btn:hover {
+  box-shadow:
+    0px 12px 30px rgba(152, 84, 122, 0.38),
+    4px 4px 14px rgba(255, 255, 255, 0.32) inset;
 }
 
 @media (prefers-reduced-motion: reduce) {

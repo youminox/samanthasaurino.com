@@ -4,10 +4,10 @@ export const content = {
   // ──────────────────────────────────────────────
   brand: {
     name: "Samantha Saurino",
-    role: "Emprendedora, Fundadora de Belle 364 & Creadora de Contenido",
+    role: "Emprendedora, Fundadora de Belle 364 & Diseño y Branding",
     slogan:
-      "Construyendo marcas con propósito, bienestar real y contenido auténtico que inspira.",
-    email: "info@belle364.com",
+      "Construyendo marcas con propósito, dirección creativa y diseño memorable.",
+    email: "sachasaor2003@gmail.com",
     website: "https://samanthasaurino.com",
     location: "Lima, Perú",
     belle364: {
@@ -24,21 +24,20 @@ export const content = {
   // SEO GLOBAL
   // ──────────────────────────────────────────────
   seo: {
-    title:
-      "Samantha Saurino | Emprendedora, Fundadora de Belle 364 y Creadora de Contenido",
+    title: "Sam — Emprendedora, Diseño & Branding | Samantha Saurino",
     description:
-      "Sitio oficial de Samantha Saurino: emprendedora peruana, fundadora de la marca de cuidado personal femenino y masculino Belle 364 y creadora de contenido digital.",
+      "Portafolio oficial de Samantha Saurino: emprendedora peruana, fundadora de Belle 364 y especialista en diseño, branding, packaging y experiencia web.",
     keywords: [
       "Samantha Saurino",
       "Belle 364",
       "emprendedora peruana",
-      "creadora de contenido",
-      "cuidado femenino y masculino",
-      "faja facial Belle 364",
-      "cinta facial adhesiva Belle 364",
-      "emprendimiento y contenido digital",
+      "diseño y branding",
+      "identidad visual",
+      "diseño web e-commerce",
+      "packaging de marca",
+      "dirección creativa",
     ],
-    ogImage: "/hero-samantha.png",
+    ogImage: "/images/sam-3d-portrait.png",
   },
 
   // ──────────────────────────────────────────────
@@ -46,11 +45,11 @@ export const content = {
   // ──────────────────────────────────────────────
   nav: [
     { label: "Inicio", href: "/" },
-    { label: "Sobre Samantha", href: "/#sobre-samantha" },
-    { label: "Belle 364", href: "/#belle-364" },
-    { label: "Creadora de Contenido", href: "/#creadora" },
+    { label: "Sobre mí", href: "/#sobre-mi" },
+    { label: "Servicios", href: "/#servicios" },
+    { label: "Proyectos", href: "/#proyectos" },
     { label: "Artículos", href: "/blog/" },
-    { label: "Contacto", href: "/#contacto" },
+    { label: "Contacto", href: "mailto:sachasaor2003@gmail.com" },
   ],
 
   // ──────────────────────────────────────────────

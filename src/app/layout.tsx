@@ -1,7 +1,19 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Open_Sans, Source_Serif_4 } from "next/font/google";
+import {
+  Playfair_Display,
+  Open_Sans,
+  Source_Serif_4,
+  Kanit,
+} from "next/font/google";
 import "./globals.css";
 import { content } from "@/content/content";
+
+const kanit = Kanit({
+  subsets: ["latin"],
+  variable: "--font-kanit",
+  display: "swap",
+  weight: ["300", "400", "500", "600", "700", "800", "900"],
+});
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -68,7 +80,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${playfair.variable} ${openSans.variable} ${sourceSerif.variable}`}
+      className={`${kanit.variable} ${playfair.variable} ${openSans.variable} ${sourceSerif.variable}`}
     >
       <head>
         {/* Google AdSense verification & script in <head> */}
@@ -79,12 +91,12 @@ export default function RootLayout({
           crossOrigin="anonymous"
         ></script>
 
-        {/* Preload hero image for fast LCP */}
+        {/* Preload hero portrait for fast LCP */}
         <link
           rel="preload"
           as="image"
-          href="/hero-samantha.webp"
-          type="image/webp"
+          href="/images/sam-3d-portrait.png"
+          type="image/png"
           fetchPriority="high"
         />
 
@@ -108,7 +120,7 @@ export default function RootLayout({
                   "@id": "https://samanthasaurino.com/#samantha",
                   name: "Samantha Saurino",
                   jobTitle:
-                    "Emprendedora, Fundadora de Belle 364 y Creadora de Contenido",
+                    "Emprendedora, Fundadora de Belle 364 y Diseño & Branding",
                   description: content.seo.description,
                   url: "https://samanthasaurino.com",
                   image: "https://samanthasaurino.com/hero-samantha.png",
