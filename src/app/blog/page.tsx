@@ -5,15 +5,15 @@ import BlogListClient from "./BlogListClient";
 
 export const metadata: Metadata = {
   title:
-    "Blog y Artículos sobre Emprendimiento, Contenido Digital y Marcas | Samantha Saurino",
+    "Blog sobre Emprendimiento, Branding, Diseño y Marcas | Samantha Saurino",
   description:
-    "Más de 770 artículos y guías prácticas de Samantha Saurino sobre emprendimiento, creación de contenido digital, redes sociales, video marketing y posicionamiento de marcas.",
+    "Guías prácticas y artículos de Samantha Saurino sobre emprendimiento, construcción de marcas, branding, e-commerce y negocios digitales.",
   alternates: { canonical: "https://samanthasaurino.com/blog/" },
   openGraph: {
     title:
-      "Blog y Artículos sobre Emprendimiento, Contenido Digital y Marcas | Samantha Saurino",
+      "Blog sobre Emprendimiento, Branding, Diseño y Marcas | Samantha Saurino",
     description:
-      "Guías, consejos y tendencias para emprendedores, creadores de contenido y marcas auténticas por Samantha Saurino.",
+      "Guías, estrategias y aprendizajes para emprendedores y marcas que buscan destacar por Samantha Saurino.",
     url: "https://samanthasaurino.com/blog/",
     type: "website",
     locale: "es_PE",
@@ -34,13 +34,13 @@ export default function BlogPage() {
             <h1 className="mt-4 text-4xl font-extrabold text-navy sm:text-5xl">
               Guías y Artículos de{" "}
               <span className="text-primary">
-                Emprendimiento y Contenido Digital
+                Emprendimiento, Branding y Marcas
               </span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-lg text-brand-gray">
-              Estrategias de crecimiento para emprendedores, creación de
-              contenido que conecta, redes sociales y lecciones reales
-              construyendo marcas como Belle 364.
+              Estrategias de crecimiento para emprendedores, diseño de marcas,
+              e-commerce y lecciones reales construyendo negocios como Belle
+              364.
             </p>
           </div>
 

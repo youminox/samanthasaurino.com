@@ -24,18 +24,19 @@ export const content = {
   // SEO GLOBAL
   // ──────────────────────────────────────────────
   seo: {
-    title: "Sam — Emprendedora, Diseño & Branding | Samantha Saurino",
+    title: "Sam Saurino | Diseño de Branding, Packaging y Web E-commerce en Perú",
     description:
-      "Portafolio oficial de Samantha Saurino: emprendedora peruana, fundadora de Belle 364 y especialista en diseño, branding, packaging y experiencia web.",
+      "Portafolio de Samantha Saurino: emprendedora, fundadora de Belle 364 y especialista en diseño de branding, identidad visual, packaging y diseño web e-commerce en Perú y Latinoamérica.",
     keywords: [
+      "diseño de branding Perú",
+      "identidad visual marcas",
+      "diseño web e-commerce Perú",
+      "diseño de packaging",
+      "dirección creativa",
       "Samantha Saurino",
+      "Sam Saurino",
       "Belle 364",
       "emprendedora peruana",
-      "diseño y branding",
-      "identidad visual",
-      "diseño web e-commerce",
-      "packaging de marca",
-      "dirección creativa",
     ],
     ogImage: "/images/sam-3d-portrait.png",
   },
@@ -49,7 +50,7 @@ export const content = {
     { label: "Servicios", href: "/#servicios" },
     { label: "Proyectos", href: "/#proyectos" },
     { label: "Artículos", href: "/blog/" },
-    { label: "Contacto", href: "mailto:sachasaor2003@gmail.com" },
+    { label: "Contacto", href: "/#contacto" },
   ],
 
   // ──────────────────────────────────────────────

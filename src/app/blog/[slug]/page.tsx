@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { BLOG_INDEX } from "@/content/blog-posts";
+import { BLOG_CATEGORIES, BLOG_INDEX } from "@/content/blog-posts";
 import { getPostBySlug } from "@/content/blog-server";
 
 type Props = {
@@ -142,7 +142,7 @@ export default async function BlogSlugPage({ params }: Props) {
                   href={`/blog/categoria/${post.categorySlug}/`}
                   className="rounded-full bg-primary/10 px-3.5 py-1 text-xs font-bold text-primary hover:bg-primary hover:text-white transition"
                 >
-                  {post.categoryName}
+                  {BLOG_CATEGORIES[post.categorySlug] ?? post.categoryName}
                 </Link>
                 <span className="text-sm text-gray-400">
                   {new Date(post.publishedAt).toLocaleDateString("es-PE", {

@@ -83,13 +83,8 @@ export default function RootLayout({
       className={`${kanit.variable} ${playfair.variable} ${openSans.variable} ${sourceSerif.variable}`}
     >
       <head>
-        {/* Google AdSense verification & script in <head> */}
+        {/* Google AdSense account ownership verification (ad script loads only on /blog/*) */}
         <meta name="google-adsense-account" content="ca-pub-1070738569472471" />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1070738569472471"
-          crossOrigin="anonymous"
-        ></script>
 
         {/* Preload hero portrait for fast LCP */}
         <link
@@ -100,15 +95,7 @@ export default function RootLayout({
           fetchPriority="high"
         />
 
-        {/* Preconnect to third-party origins */}
-        <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
-        <link
-          rel="preconnect"
-          href="https://fundingchoicesmessages.google.com"
-          crossOrigin="anonymous"
-        />
-
-        {/* Schema: Person (Samantha Saurino) & Organization (Belle 364) */}
+        {/* Schema: WebSite, Person, ProfessionalService (OfferCatalog) & Organization (Belle 364) */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -116,15 +103,33 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@graph": [
                 {
+                  "@type": "WebSite",
+                  "@id": "https://samanthasaurino.com/#website",
+                  url: "https://samanthasaurino.com/",
+                  name: "Samantha Saurino — Emprendedora, Diseño & Branding",
+                  inLanguage: "es-PE",
+                  publisher: {
+                    "@id": "https://samanthasaurino.com/#samantha",
+                  },
+                },
+                {
                   "@type": "Person",
                   "@id": "https://samanthasaurino.com/#samantha",
                   name: "Samantha Saurino",
+                  alternateName: "Sam Saurino",
                   jobTitle:
-                    "Emprendedora, Fundadora de Belle 364 y Diseño & Branding",
+                    "Emprendedora, Fundadora de Belle 364 y Especialista en Diseño y Branding",
                   description: content.seo.description,
-                  url: "https://samanthasaurino.com",
-                  image: "https://samanthasaurino.com/hero-samantha.png",
+                  url: "https://samanthasaurino.com/",
+                  image: "https://samanthasaurino.com/images/sam-3d-portrait.png",
                   email: content.brand.email,
+                  knowsAbout: [
+                    "Branding e Identidad Visual",
+                    "Dirección Creativa y Packaging",
+                    "Diseño Web y E-commerce",
+                    "Desarrollo de Marca Propia",
+                    "Posicionamiento de Marcas",
+                  ],
                   nationality: {
                     "@type": "Country",
                     name: "Perú",
@@ -134,19 +139,67 @@ export default function RootLayout({
                   },
                 },
                 {
-                  "@type": "Service",
-                  "@id": "https://samanthasaurino.com/#servicio-diseno-web",
-                  name: "Diseño y Desarrollo de Páginas Web y E-commerce con IA",
+                  "@type": "ProfessionalService",
+                  "@id": "https://samanthasaurino.com/#estudio",
+                  name: "Samantha Saurino — Estudio de Branding, Packaging y Diseño Web",
                   description:
-                    "Diseño y desarrollo de páginas web profesionales y tiendas online de alta conversión con IA Chat de ventas, sistemas de Upsell y Cross-Sell, Lookbook 3D y pagos locales.",
-                  provider: {
+                    "Servicios profesionales de branding, identidad visual, dirección creativa, packaging y diseño web e-commerce para marcas y emprendedores en Perú y Latinoamérica.",
+                  url: "https://samanthasaurino.com/#servicios",
+                  email: content.brand.email,
+                  image: "https://samanthasaurino.com/images/sam-3d-portrait.png",
+                  founder: {
                     "@id": "https://samanthasaurino.com/#samantha",
                   },
-                  areaServed: {
-                    "@type": "Country",
-                    name: "Perú",
+                  areaServed: [
+                    { "@type": "Country", name: "Perú" },
+                    { "@type": "Place", name: "Latinoamérica" },
+                  ],
+                  hasOfferCatalog: {
+                    "@type": "OfferCatalog",
+                    name: "Servicios de Branding y Diseño",
+                    itemListElement: [
+                      {
+                        "@type": "Offer",
+                        itemOffered: {
+                          "@type": "Service",
+                          name: "Branding & Identidad Visual",
+                          url: "https://samanthasaurino.com/#servicios",
+                        },
+                      },
+                      {
+                        "@type": "Offer",
+                        itemOffered: {
+                          "@type": "Service",
+                          name: "Dirección Creativa & Packaging",
+                          url: "https://samanthasaurino.com/#servicios",
+                        },
+                      },
+                      {
+                        "@type": "Offer",
+                        itemOffered: {
+                          "@type": "Service",
+                          name: "Diseño Web & E-commerce",
+                          url: "https://samanthasaurino.com/#servicios",
+                        },
+                      },
+                      {
+                        "@type": "Offer",
+                        itemOffered: {
+                          "@type": "Service",
+                          name: "Desarrollo de Marca Propia",
+                          url: "https://samanthasaurino.com/#servicios",
+                        },
+                      },
+                      {
+                        "@type": "Offer",
+                        itemOffered: {
+                          "@type": "Service",
+                          name: "Consultoría de Posicionamiento",
+                          url: "https://samanthasaurino.com/#servicios",
+                        },
+                      },
+                    ],
                   },
-                  url: "https://samanthasaurino.com/#portafolio-web",
                 },
                 {
                   "@type": "Organization",

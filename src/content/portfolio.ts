@@ -1,10 +1,23 @@
 export const CONTACT_EMAIL = "sachasaor2003@gmail.com";
 
+const CONTACT_SUBJECT = "Consulta de Branding y Diseño — samanthasaurino.com";
+const CONTACT_BODY =
+  "Hola Sam,\n\nVi tu portafolio en samanthasaurino.com y me gustaría conversar contigo sobre un proyecto de branding y diseño.\n\nMi marca o negocio es: ";
+
 export const CONTACT_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  "Consulta de Branding y Diseño — samanthasaurino.com"
-)}&body=${encodeURIComponent(
-  "Hola Sam,\n\nVi tu portafolio en samanthasaurino.com y me gustaría conversar contigo sobre un proyecto de branding y diseño.\n\nMi marca o negocio es: "
+  CONTACT_SUBJECT
+)}&body=${encodeURIComponent(CONTACT_BODY)}`;
+
+export const CONTACT_GMAIL_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+  CONTACT_EMAIL
+)}&su=${encodeURIComponent(CONTACT_SUBJECT)}&body=${encodeURIComponent(
+  CONTACT_BODY
 )}`;
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
 
 export interface PortfolioNavLink {
   label: string;
@@ -39,7 +52,7 @@ export const portfolioData = {
     { label: "Sobre mí", href: "#sobre-mi" },
     { label: "Servicios", href: "#servicios" },
     { label: "Proyectos", href: "#proyectos" },
-    { label: "Contacto", href: CONTACT_MAILTO },
+    { label: "Contacto", href: "#contacto" },
   ] as PortfolioNavLink[],
 
   hero: {
@@ -227,5 +240,37 @@ export const portfolioData = {
         },
       },
     ] as ProjectItem[],
+  },
+
+  faqs: {
+    eyebrow: "Preguntas Frecuentes",
+    heading: "Resolvemos tus dudas",
+    items: [
+      {
+        question: "¿Qué incluye un proyecto de branding e identidad visual?",
+        answer:
+          "Cada sistema de branding se diseña a medida e incluye diagnóstico de marca, logotipo principal y variaciones, paleta cromática, sistema tipográfico, dirección visual y manual de uso para que tu marca mantenga coherencia en empaques, web y todos sus puntos de contacto.",
+      },
+      {
+        question: "¿Puedo contratar solo diseño de packaging o solo diseño web e-commerce?",
+        answer:
+          "Sí. Puedes trabajar un lanzamiento integral desde cero (identidad, packaging y tienda online) o enfocarte en una etapa específica como el rediseño de tu tienda e-commerce, la experiencia de unboxing o una consultoría de posicionamiento visual.",
+      },
+      {
+        question: "¿Cuánto tiempo toma desarrollar una marca o tienda online?",
+        answer:
+          "Un proyecto de identidad visual suele tomar entre 3 y 4 semanas, mientras que un diseño web o tienda e-commerce completa toma entre 3 y 6 semanas según el alcance, el catálogo y las integraciones requeridas.",
+      },
+      {
+        question: "¿Trabajas solo con marcas en Perú o también con clientes en otros países?",
+        answer:
+          "Trabajo con emprendedores y marcas establecidas en Lima, todo el Perú y Latinoamérica (así como proyectos hispanohablantes en Estados Unidos y Europa), con un proceso 100% remoto, ordenado y entregas claras en cada fase.",
+      },
+      {
+        question: "¿Cómo iniciamos un proyecto de branding o diseño juntas?",
+        answer:
+          "Solo haz clic en Contáctame o escríbeme a sachasaor2003@gmail.com contándome brevemente sobre tu marca, tus objetivos y qué necesitas. Te responderé con los siguientes pasos y una propuesta adaptada a tu negocio.",
+      },
+    ] as FaqItem[],
   },
 };

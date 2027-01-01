@@ -17,10 +17,10 @@ export interface BlogPost extends BlogPostMeta {
 }
 
 export const BLOG_CATEGORIES: Record<string, string> = {
-  contenido: "Creadora de Contenido y Guías",
+  contenido: "Estrategia de Marca y Guías",
   consejos: "Consejos para Emprendedores",
-  marketing: "Marketing Digital y UGC",
-  tendencias: "Tendencias de Video Marketing",
+  marketing: "Marketing Digital para Marcas",
+  tendencias: "Tendencias Digitales",
   "redes-sociales": "Redes Sociales para Marcas",
   biografia: "Historia y Biografía",
   "cuidado-facial-femenino": "Cuidado Facial Femenino",

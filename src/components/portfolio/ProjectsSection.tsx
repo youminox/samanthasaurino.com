@@ -5,9 +5,9 @@ import Link from "next/link";
 import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
 import { ArrowUpRight, Globe, Smartphone } from "lucide-react";
 import FadeIn from "./FadeIn";
-import { ContactButton, LiveProjectButton } from "./Buttons";
+import FaqSection from "./FaqSection";
+import { ContactActions, LiveProjectButton } from "./Buttons";
 import {
-  CONTACT_EMAIL,
   portfolioData,
   type ProjectItem,
 } from "@/content/portfolio";
@@ -251,8 +251,14 @@ export default function ProjectsSection() {
           ))}
         </div>
 
+        {/* FAQ Section with FAQPage JSON-LD */}
+        <FaqSection />
+
         {/* Closing Contact CTA & Subtle Portfolio Footer */}
-        <div className="mt-16 border-t border-[#F3DCE8]/15 pt-14 text-center sm:mt-20 sm:pt-16">
+        <div
+          id="contacto"
+          className="mt-16 border-t border-[#F3DCE8]/15 pt-14 text-center sm:mt-20 sm:pt-16"
+        >
           <FadeIn delay={0} y={24}>
             <p className="text-xs font-medium uppercase tracking-[0.25em] text-[#D9A7C3]">
               ¿Lista para elevar tu marca?
@@ -267,11 +273,8 @@ export default function ProjectsSection() {
               Escríbeme directamente y conversemos sobre tu proyecto de branding,
               packaging o diseño web.
             </p>
-            <div className="mt-7 flex flex-col items-center gap-3">
-              <ContactButton label="Contáctame" />
-              <span className="text-xs tracking-wider text-[#F3DCE8]/55">
-                {CONTACT_EMAIL}
-              </span>
+            <div className="mt-8">
+              <ContactActions label="Contáctame" theme="dark" />
             </div>
           </FadeIn>
 

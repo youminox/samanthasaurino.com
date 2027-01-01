@@ -44,7 +44,7 @@ export default function BlogListClient({
                 setSearchQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              placeholder="Buscar artículos sobre emprendimiento, redes sociales, contenido..."
+              placeholder="Buscar artículos sobre emprendimiento, branding, diseño y marcas..."
               className="w-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 pl-11 text-sm text-brand-black focus:border-primary focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary/20"
             />
             <svg
@@ -118,7 +118,7 @@ export default function BlogListClient({
                     loading="lazy"
                   />
                   <span className="absolute top-3 left-3 rounded-full bg-primary/90 backdrop-blur-sm px-3 py-1 text-[11px] font-bold text-white shadow">
-                    {post.categoryName}
+                    {BLOG_CATEGORIES[post.categorySlug] ?? post.categoryName}
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
